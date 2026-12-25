@@ -163,33 +163,9 @@ This is a real answer from the practice set, shortened. The title says Graphite,
 
 ## How it works
 
-```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 35, "rankSpacing": 32}}}%%
-flowchart TD
-    A["Seller's listing<br/>title + description"] --> B["<b>1. Read</b> (extract_attributes)<br/>brand, model and details"]
-    B --> C{"Any words<br/>left over?"}
-    C -- yes --> D["<b>2. Explain</b> (explain_words)<br/>the LLM explains,<br/>code checks it"]
-    C -- no --> E
-    D --> E{"<b>3. Rulebook</b><br/>enough evidence?"}
-    E -- "no, and this is missing" --> F["<b>4. Planner</b><br/>the LLM picks the next tool,<br/>code is the backup"]
-    F --> G["<b>5. Run the tool</b><br/>search_catalogue,<br/>search_product_family,<br/>get_product_details<br/>or compare_products"]
-    K[("<b>Catalogue</b><br/>150 products")] -.-> G
-    G --> H[("<b>Notebook</b><br/>facts, products,<br/>comparisons, steps")]
-    H --> E
-    E -- yes --> I["<b>Answer as JSON</b><br/>decision, evidence,<br/>reason, confidence"]
-    E -- "8 tool calls used" --> J["<b>HUMAN_REVIEW</b><br/>a person checks"]
+<img src="docs/architecture-diagram.png" alt="Diagram: read the listing, explain leftover words, check the rules, pick a tool, run it, save it in the notebook, and check the rules again until there is an answer" width="700">
 
-    classDef code fill:#dbeafe,stroke:#2563eb,color:#111827
-    classDef llm fill:#ede9fe,stroke:#7c3aed,color:#111827
-    classDef person fill:#ffedd5,stroke:#ea580c,color:#111827
-    classDef plain fill:#f3f4f6,stroke:#6b7280,color:#111827
-    class B,C,E,G,H,K code
-    class D,F llm
-    class J person
-    class A,I plain
-```
-
-Blue is code, purple is where the LLM helps, and orange is a person. If the diagram shows up as code, [open it as a picture](docs/architecture-diagram.png).
+Blue is code, purple is where the LLM helps, and orange is a person.
 
 1. **Read.** Code reads the title and description and crosses out everything it understands: brand, model, colour, sizes and so on. It also fixes small typos in brand and model names.
 2. **Explain.** If some words are left over, like "half a terabyte", the LLM explains them. Code checks the explanation before using it.
@@ -211,6 +187,16 @@ So the path depends on the listing. In my last run, 149 listings took 14 differe
 | `explain_words` | Explains wording that code can't read | The LLM, checked by code |
 
 `get_product_details` wasn't needed for any of my 149 test listings, because the search already returns the full product.
+
+### The models
+
+| Model | What it does here | Where it runs |
+|---|---|---|
+| `qwen3.5:4b` (3.4 GB) | The LLM: explains odd wording, and picks the next tool | Ollama |
+| `Xenova/all-MiniLM-L6-v2` (23 MB) | The embedding model: helps the search find products with a similar meaning | Inside Node.js |
+| `qwen3.5:9b` (6.6 GB) | A bigger LLM that [I tested](#would-a-bigger-llm-help). It's optional | Ollama |
+
+All of them are free, and they run on your own computer.
 
 ### The rules
 
@@ -371,7 +357,7 @@ src/
   eval/      the scoring
   cli.ts     where the program starts
 tests/       automatic tests
-docs/        six example traces, and the diagram as a picture
+docs/        the diagram, and six example traces
 reports/     the full scores: the last run (results.md), and the two tests with the 9B
 traces/      every step of every listing, for the same three runs
 ```
