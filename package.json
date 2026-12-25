@@ -1,0 +1,26 @@
+{
+  "name": "listing-agent",
+  "version": "1.0.0",
+  "description": "An AI agent that checks seller listings against a product catalogue",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "tsx src/check.ts",
+    "start": "tsx src/cli.ts",
+    "evaluate": "tsx src/eval/evaluate.ts",
+    "test": "tsx --test tests/*.test.ts",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "csv-parse": "^7.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}

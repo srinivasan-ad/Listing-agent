@@ -1,0 +1,51 @@
+listing_id,title,description,expected_decision,expected_product_id,expected_family_id
+D54416,Arvexa Forge L14 - 32GB memory,Laptop. 32GB memory. Other specifications not supplied.,HUMAN_REVIEW,,F006
+D66582,Wave B2 Max / Auralis / without active noise cancellation / BT wireless / Ivory,Brand: Auralis. Headphones in Ivory.,EXACT_MATCH,P0098,F020
+D50900,Tab Z4 by Veylan | 5G,128 GB storage; Mint Green.,VARIANT_MATCH,,F014
+D30682,VEYLAN ORBIT S8 - Midnight Black,"128 GB storage, 8 GB RAM. Factory sealed.",EXACT_MATCH,P0016,F004
+D84343,Slate N7 / Tenvio / 16GB memory / 1 TB SSD / Silver,Brand: Tenvio. Laptop in Silver.,EXACT_MATCH,P0045,F009
+D95400,Vista M24 by Arvexa | 144Hz,1080p; Black.,VARIANT_MATCH,,F026
+D40034,Tenvio Slate N7 Graphite 1 TB SSD 16GB memory,Laptop; retail packaging.,EXACT_MATCH,P0042,F009
+D24821,"Auralis Nimbus R6 | Ivory, wired connection","Headphones, model Nimbus R6, active noise cancelling.",NEW_PRODUCT,,
+D42553,"Arvexa Forge L16 - Graphite, 512 GB storage, 32GB memory",Laptop. color: Silver.,DATA_CONFLICT,,F008
+D12619,"Nivora Pulse X6 - Midnight Black, 128 GB storage, 8 GB RAM","Nivora Pulse X5; Midnight Black, 128 GB storage, 8 GB RAM.",DATA_CONFLICT,,
+D10474,"Auralis Wave B2 - Ivory, wired connection",Headphones with without active noise cancellation. Ivory.,VARIANT_MATCH,,F019
+D15191,Arvexa Vista M24 Pro - Black,Monitor. Black. Other specifications not supplied.,HUMAN_REVIEW,,F027
+D93597,Auralis Wave B2 Max - wired connection,Headphones. wired connection. Other specifications not supplied.,HUMAN_REVIEW,,F020
+D27299,"Tenvio Arc A2 Max - Sand, 46 mm case",Smartwatch with Bluetooth. Sand.,VARIANT_MATCH,,F025
+D64624,"Strideon Tempo W3 - Sand, 46 mm case, Bluetooth",Smartwatch. color: Black.,DATA_CONFLICT,,F021
+D13868,"Auralis Ember Z6 | Charcoal, BT wireless","Headphones, model Ember Z6, without active noise cancellation.",NEW_PRODUCT,,
+D78676,"Strideon Tempo W3 Pro - Sand, 46 mm case, Bluetooth",Smartwatch. color: Black.,DATA_CONFLICT,,F022
+D89725,"Tenvio Slate N7 - Silver, 512 GB storage, 32GB memory",Laptop. color: Graphite.,DATA_CONFLICT,,F009
+D49315,"Pixora Flare J1 | White, 1440p","Monitor, model Flare J1, 75Hz.",NEW_PRODUCT,,
+D23543,"Auralis Wave B2 - Charcoal, wired connection, without active noise cancellation","Auralis Wave B2 Max; Charcoal, wired connection, without active noise cancellation.",DATA_CONFLICT,,
+D28077,Niovra Pulse X6 | Midnight Black,Smartphone. Nivora model Pulse X6; 128 GB storage; 8 GB RAM.,EXACT_MATCH,P0011,F003
+D37361,"Auralis Wave B2 Max - Charcoal, BT wireless",Headphones with active noise cancelling. Charcoal.,VARIANT_MATCH,,F020
+D29231,"Nivora Pulse X5 - Midnight Black, 256 GB storage, 8 GB RAM","Nivora Pulse X6; Midnight Black, 256 GB storage, 8 GB RAM.",DATA_CONFLICT,,
+D99315,Frame Q5 Plus / Pixora / 144Hz / 1080p / White,Brand: Pixora. Monitor in White.,EXACT_MATCH,P0149,F030
+D54893,Strideon Tempo W3,Smartwatch. LTE. Other specifications not supplied.,HUMAN_REVIEW,,F021
+D52461,"Kestavo Atlas G9 | Graphite, 1 TB SSD","Laptop, model Atlas G9, 32GB memory.",NEW_PRODUCT,,
+D10781,"Pixora Frame Q5 Plus - White, 1440p, 75Hz",Monitor. resolution: FHD.,DATA_CONFLICT,,F030
+D56091,Veylan Tab Z4 Pro,Tablet. Space Grey. Other specifications not supplied.,HUMAN_REVIEW,,F015
+D80785,"Veylan Quasar K9 | Ocean Blue, 256 GB storage","Smartphone, model Quasar K9, 8 GB RAM.",NEW_PRODUCT,,
+D81701,"Nivora Canvas T12 - Space Grey, 128G storage, Wi-Fi",Tablet. storage gb: 64 GB storage.,DATA_CONFLICT,,F013
+D73964,"Pixora Frame Q5 Plus - Black, 1440p, 144Hz",Monitor. resolution: FHD.,DATA_CONFLICT,,F030
+D98719,"Nivora Pulse X6 - Ocean Blue, 128G storage",Smartphone with 8 GB RAM. Ocean Blue.,VARIANT_MATCH,,F003
+D30947,NIVORA CANVAS T12 - Space Grey,"128 GB storage, 5G. Factory sealed.",EXACT_MATCH,P0063,F013
+D49608,"Veylan Vortex Y7 | Ocean Blue, 128 GB storage","Smartphone, model Vortex Y7, 8 GB RAM.",NEW_PRODUCT,,
+D93970,Veylan Orbit S8,Smartphone. 256G storage. Other specifications not supplied.,HUMAN_REVIEW,,F004
+D85432,Sonvex Echo H40 Ivory wired connection active noise cancelling,Headphones; retail packaging.,EXACT_MATCH,P0080,F016
+D45635,Frame Q5 Plus by Pixora | 75Hz,1440p; Black.,VARIANT_MATCH,,F030
+D39135,"Kestavo Solstice C3 | Black, 46 mm case","Smartwatch, model Solstice C3, LTE.",NEW_PRODUCT,,
+D70566,Niovra Canvas T12 | Space Grey,Tablet. Nivora model Canvas T12; 64 GB storage; Wi-Fi.,EXACT_MATCH,P0061,F013
+D89653,Tab Z4 by Veylan | Wi-Fi,64 GB storage; Mint Green.,VARIANT_MATCH,,F014
+D10617,Tenvio Arc A2 Max,Smartwatch. Bluetooth. Other specifications not supplied.,HUMAN_REVIEW,,F025
+D70269,Sonvex Echo H40 - BT wireless,Headphones. BT wireless. Other specifications not supplied.,HUMAN_REVIEW,,F016
+D53130,"Veylan Prism E2 | Mint Green, 128 GB storage","Tablet, model Prism E2, Wi-Fi.",NEW_PRODUCT,,
+D64599,"Arvexa Forge L16 - Graphite, 1 TB SSD",Laptop with 16GB memory. Graphite.,VARIANT_MATCH,,F008
+D49963,Tevnio Arc A2 Max | Sand,Smartwatch. Tenvio model Arc A2 Max; 46 mm case; LTE.,EXACT_MATCH,P0125,F025
+D19013,"Kestavo Drift D8 | Silver, 1 TB SSD","Laptop, model Drift D8, 16GB memory.",NEW_PRODUCT,,
+D93977,Arvexa Vista M24 - White,Monitor. White. Other specifications not supplied.,HUMAN_REVIEW,,F026
+D59662,Veylan Tab Z4,Tablet. Space Grey. Other specifications not supplied.,HUMAN_REVIEW,,F014
+D92594,"Nivora Summit U2 | Space Grey, 128 GB storage","Tablet, model Summit U2, Wi-Fi.",NEW_PRODUCT,,
+D56032,"Strideon Tempo W3 - Black, 42 mm case",Smartwatch with LTE. Black.,VARIANT_MATCH,,F021

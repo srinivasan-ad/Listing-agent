@@ -1,0 +1,4199 @@
+[
+  {
+    "listing": {
+      "listing_id": "D54416",
+      "title": "Arvexa Forge L14 - 32GB memory",
+      "description": "Laptop. 32GB memory. Other specifications not supplied."
+    },
+    "result": {
+      "listing_id": "D54416",
+      "decision": "HUMAN_REVIEW",
+      "product_id": "",
+      "family_id": "F006",
+      "candidate_products": [
+        "P0029",
+        "P0027"
+      ],
+      "evidence": [
+        {
+          "attribute": "ram_gb",
+          "listing_title": "32",
+          "listing_description": "32",
+          "catalogue": "32"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Arvexa",
+          "listing_description": null,
+          "catalogue": "Arvexa"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Forge L14",
+          "listing_description": null,
+          "catalogue": "Forge L14"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Laptop",
+          "catalogue": "Laptop"
+        }
+      ],
+      "reason": "The listing doesn't say: color, storage_gb",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Send to a person. The listing doesn't say: color, storage_gb",
+      "requires_human_review": true,
+      "tool_calls": 2
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "ram_gb = 32, brand = Arvexa, model = Forge L14, ram_gb = 32, category = Laptop",
+        "ms": 0
+      },
+      {
+        "tool": "search_product_family",
+        "input": "Arvexa Forge L14",
+        "why": "This tool will retrieve all versions of this specific laptop model to check if any match our catalogue.",
+        "pickedBy": "llm",
+        "result": "Arvexa Forge L14: P0028, P0029, P0027, P0026, P0030",
+        "ms": 6
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D66582",
+      "title": "Wave B2 Max / Auralis / without active noise cancellation / BT wireless / Ivory",
+      "description": "Brand: Auralis. Headphones in Ivory."
+    },
+    "result": {
+      "listing_id": "D66582",
+      "decision": "EXACT_MATCH",
+      "product_id": "P0098",
+      "family_id": "F020",
+      "candidate_products": [
+        "P0098"
+      ],
+      "evidence": [
+        {
+          "attribute": "noise_cancellation",
+          "listing_title": "No ANC",
+          "listing_description": null,
+          "catalogue": "No ANC"
+        },
+        {
+          "attribute": "connectivity",
+          "listing_title": "Bluetooth",
+          "listing_description": null,
+          "catalogue": "Bluetooth"
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Ivory",
+          "listing_description": "Ivory",
+          "catalogue": "Ivory"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Auralis",
+          "listing_description": "Auralis",
+          "catalogue": "Auralis"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Wave B2 Max",
+          "listing_description": null,
+          "catalogue": "Wave B2 Max"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Headphones",
+          "catalogue": "Headphones"
+        }
+      ],
+      "reason": "Every detail matches P0098",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Link this listing to P0098",
+      "requires_human_review": false,
+      "tool_calls": 3
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "noise_cancellation = No ANC, connectivity = Bluetooth, color = Ivory, brand = Auralis, model = Wave B2 Max, category = Headphones, color = Ivory, brand = Auralis",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Auralis Wave B2 Max Ivory",
+        "why": "This tool will retrieve similar products from our catalogue to check if this specific model exists.",
+        "pickedBy": "llm",
+        "result": "P0099 Auralis Wave B2 Max Ivory Bluetooth ANC; P0095 Auralis Wave B2 Ivory Wired ANC; P0094 Auralis Wave B2 Ivory Bluetooth ANC; P0100 Auralis Wave B2 Max Ivory Wired No ANC; P0098 Auralis Wave B2 Max Ivory Bluetooth No ANC",
+        "ms": 5
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0099, P0095, P0094, P0100, P0098",
+        "why": "This tool directly compares the listing against all found products to identify exact matches or differences.",
+        "pickedBy": "llm",
+        "result": "P0099: 1 different, 0 missing; P0095: 3 different, 0 missing; P0094: 2 different, 0 missing; P0100: 1 different, 0 missing; P0098: 0 different, 0 missing",
+        "ms": 0
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D50900",
+      "title": "Tab Z4 by Veylan | 5G",
+      "description": "128 GB storage; Mint Green."
+    },
+    "result": {
+      "listing_id": "D50900",
+      "decision": "VARIANT_MATCH",
+      "product_id": "",
+      "family_id": "F014",
+      "candidate_products": [
+        "P0069",
+        "P0075",
+        "P0070"
+      ],
+      "evidence": [
+        {
+          "attribute": "connectivity",
+          "listing_title": "5G",
+          "listing_description": null,
+          "catalogue": "5G"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Veylan",
+          "listing_description": null,
+          "catalogue": "Veylan"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Tab Z4",
+          "listing_description": null,
+          "catalogue": "Tab Z4"
+        },
+        {
+          "attribute": "storage_gb",
+          "listing_title": null,
+          "listing_description": "128",
+          "catalogue": "64"
+        },
+        {
+          "attribute": "color",
+          "listing_title": null,
+          "listing_description": "Mint Green",
+          "catalogue": "Mint Green"
+        }
+      ],
+      "reason": "We have Tab Z4, but none of its 5 versions match these details",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Add this version to the product family",
+      "requires_human_review": false,
+      "tool_calls": 5
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "connectivity = 5G, brand = Veylan, model = Tab Z4, storage_gb = 128, color = Mint Green",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Veylan Tab Z4 Mint Green",
+        "why": "This tool will search for products matching all specific attributes to find if we already have this exact item.",
+        "pickedBy": "llm",
+        "result": "P0069 Veylan Tab Z4 Mint Green 64 GB storage 5G; P0075 Veylan Tab Z4 Pro Mint Green 128 GB storage 5G; P0070 Veylan Tab Z4 Mint Green 128 GB storage Wi-Fi; P0074 Veylan Tab Z4 Pro Mint Green 128 GB storage Wi-Fi; P0073 Veylan Tab Z4 Pro Mint Green 64 GB storage Wi-Fi",
+        "ms": 13
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0069, P0075, P0070, P0074, P0073",
+        "why": "This tool directly compares the listing against all found products to identify exact matches or differences.",
+        "pickedBy": "llm",
+        "result": "P0069: 1 different, 0 missing; P0075: 1 different, 0 missing; P0070: 1 different, 0 missing; P0074: 2 different, 0 missing; P0073: 3 different, 0 missing",
+        "ms": 0
+      },
+      {
+        "tool": "search_product_family",
+        "input": "Veylan Tab Z4",
+        "why": "The listing specifies 'Tab Z4' but the catalogue search returned mixed results including 'Pro' variants, so searching by family ensures we capture all possible versions of this model.",
+        "pickedBy": "llm",
+        "result": "Veylan Tab Z4: P0068, P0066, P0069, P0070, P0067",
+        "ms": 10
+      },
+      {
+        "tool": "compare_products",
+        "input": "the products found so far",
+        "why": "Check the details against Tab Z4",
+        "pickedBy": "code",
+        "result": "P0068: 1 different, 0 missing; P0066: 3 different, 0 missing; P0067: 2 different, 0 missing",
+        "ms": 0
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D30682",
+      "title": "VEYLAN ORBIT S8 - Midnight Black",
+      "description": "128 GB storage, 8 GB RAM. Factory sealed."
+    },
+    "result": {
+      "listing_id": "D30682",
+      "decision": "EXACT_MATCH",
+      "product_id": "P0016",
+      "family_id": "F004",
+      "candidate_products": [
+        "P0016"
+      ],
+      "evidence": [
+        {
+          "attribute": "color",
+          "listing_title": "Midnight Black",
+          "listing_description": null,
+          "catalogue": "Midnight Black"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Veylan",
+          "listing_description": null,
+          "catalogue": "Veylan"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Orbit S8",
+          "listing_description": null,
+          "catalogue": "Orbit S8"
+        },
+        {
+          "attribute": "ram_gb",
+          "listing_title": null,
+          "listing_description": "8",
+          "catalogue": "8"
+        },
+        {
+          "attribute": "storage_gb",
+          "listing_title": null,
+          "listing_description": "128",
+          "catalogue": "128"
+        }
+      ],
+      "reason": "Every detail matches P0016",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Link this listing to P0016",
+      "requires_human_review": false,
+      "tool_calls": 3
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "color = Midnight Black, brand = Veylan, model = Orbit S8, ram_gb = 8, storage_gb = 128",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Veylan Orbit S8 Midnight Black",
+        "why": "This tool will retrieve similar products from the catalogue to check if this specific item already exists.",
+        "pickedBy": "llm",
+        "result": "P0016 Veylan Orbit S8 Midnight Black 128 GB storage 8 GB RAM; P0017 Veylan Orbit S8 Midnight Black 256 GB storage 12 GB RAM; P0022 Veylan Orbit S8 Plus Midnight Black 256 GB storage 8 GB RAM; P0021 Veylan Orbit S8 Plus Midnight Black 128 GB storage 12 GB RAM; P0020 Veylan Orbit S8 Ocean Blue 256 GB storage 8 GB RAM",
+        "ms": 5
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0016, P0017, P0022, P0021, P0020",
+        "why": "We need to verify if the listing matches any of the found products by comparing their specifications.",
+        "pickedBy": "llm",
+        "result": "P0016: 0 different, 0 missing; P0017: 2 different, 0 missing; P0022: 2 different, 0 missing; P0021: 2 different, 0 missing; P0020: 2 different, 0 missing",
+        "ms": 0
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D84343",
+      "title": "Slate N7 / Tenvio / 16GB memory / 1 TB SSD / Silver",
+      "description": "Brand: Tenvio. Laptop in Silver."
+    },
+    "result": {
+      "listing_id": "D84343",
+      "decision": "EXACT_MATCH",
+      "product_id": "P0045",
+      "family_id": "F009",
+      "candidate_products": [
+        "P0045"
+      ],
+      "evidence": [
+        {
+          "attribute": "ram_gb",
+          "listing_title": "16",
+          "listing_description": null,
+          "catalogue": "16"
+        },
+        {
+          "attribute": "storage_gb",
+          "listing_title": "1024",
+          "listing_description": null,
+          "catalogue": "1024"
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Silver",
+          "listing_description": "Silver",
+          "catalogue": "Silver"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Tenvio",
+          "listing_description": "Tenvio",
+          "catalogue": "Tenvio"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Slate N7",
+          "listing_description": null,
+          "catalogue": "Slate N7"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Laptop",
+          "catalogue": "Laptop"
+        }
+      ],
+      "reason": "Every detail matches P0045",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Link this listing to P0045",
+      "requires_human_review": false,
+      "tool_calls": 3
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "ram_gb = 16, storage_gb = 1024, color = Silver, brand = Tenvio, model = Slate N7, category = Laptop, color = Silver, brand = Tenvio",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Tenvio Slate N7 Silver",
+        "why": "This tool will retrieve similar products from the catalogue to check if this specific laptop is already listed.",
+        "pickedBy": "llm",
+        "result": "P0045 Tenvio Slate N7 Silver 1024 GB storage 16 GB RAM; P0044 Tenvio Slate N7 Silver 512 GB storage 32 GB RAM; P0050 Tenvio Slate N7 Air Silver 1024 GB storage 16 GB RAM; P0049 Tenvio Slate N7 Air Silver 512 GB storage 32 GB RAM; P0041 Tenvio Slate N7 Graphite 512 GB storage 16 GB RAM",
+        "ms": 6
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0045, P0044, P0050, P0049, P0041",
+        "why": "We must verify if any of the found products exactly match our listing's specifications before concluding. ",
+        "pickedBy": "llm",
+        "result": "P0045: 0 different, 0 missing; P0044: 2 different, 0 missing; P0050: 1 different, 0 missing; P0049: 3 different, 0 missing; P0041: 2 different, 0 missing",
+        "ms": 0
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D95400",
+      "title": "Vista M24 by Arvexa | 144Hz",
+      "description": "1080p; Black."
+    },
+    "result": {
+      "listing_id": "D95400",
+      "decision": "VARIANT_MATCH",
+      "product_id": "",
+      "family_id": "F026",
+      "candidate_products": [
+        "P0126",
+        "P0131",
+        "P0137"
+      ],
+      "evidence": [
+        {
+          "attribute": "refresh_hz",
+          "listing_title": "144",
+          "listing_description": null,
+          "catalogue": "75"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Arvexa",
+          "listing_description": null,
+          "catalogue": "Arvexa"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Vista M24",
+          "listing_description": null,
+          "catalogue": "Vista M24"
+        },
+        {
+          "attribute": "resolution",
+          "listing_title": null,
+          "listing_description": "FHD",
+          "catalogue": "FHD"
+        },
+        {
+          "attribute": "color",
+          "listing_title": null,
+          "listing_description": "Black",
+          "catalogue": "Black"
+        }
+      ],
+      "reason": "We have Vista M24, but none of its 5 versions match these details",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Add this version to the product family",
+      "requires_human_review": false,
+      "tool_calls": 5
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "refresh_hz = 144, brand = Arvexa, model = Vista M24, resolution = FHD, color = Black",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Vista M24 Arvexa Black FHD",
+        "why": "This tool will retrieve similar products from the catalogue to check if we already stock this item.",
+        "pickedBy": "llm",
+        "result": "P0126 Arvexa Vista M24 Black FHD 75 Hz refresh; P0131 Arvexa Vista M24 Pro Black FHD 144 Hz refresh; P0136 Arvexa Vista M27 Black FHD 75 Hz refresh; P0137 Arvexa Vista M27 Black FHD 144 Hz refresh; P0128 Arvexa Vista M24 White FHD 75 Hz refresh",
+        "ms": 5
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0126, P0131, P0136, P0137, P0128",
+        "why": "We need to verify if any of the found products match the listing's specific 144Hz refresh rate.}",
+        "pickedBy": "llm",
+        "result": "P0126: 1 different, 0 missing; P0131: 1 different, 0 missing; P0136: 2 different, 0 missing; P0137: 1 different, 0 missing; P0128: 2 different, 0 missing",
+        "ms": 0
+      },
+      {
+        "tool": "search_product_family",
+        "input": "Arvexa Vista M24",
+        "why": "To ensure we have every possible variant of this model before comparing them against the listing.",
+        "pickedBy": "llm",
+        "result": "Arvexa Vista M24: P0126, P0130, P0128, P0127, P0129",
+        "ms": 5
+      },
+      {
+        "tool": "compare_products",
+        "input": "the products found so far",
+        "why": "Check the details against Vista M24",
+        "pickedBy": "code",
+        "result": "P0130: 3 different, 0 missing; P0127: 1 different, 0 missing; P0129: 1 different, 0 missing",
+        "ms": 0
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D40034",
+      "title": "Tenvio Slate N7 Graphite 1 TB SSD 16GB memory",
+      "description": "Laptop; retail packaging."
+    },
+    "result": {
+      "listing_id": "D40034",
+      "decision": "EXACT_MATCH",
+      "product_id": "P0042",
+      "family_id": "F009",
+      "candidate_products": [
+        "P0042"
+      ],
+      "evidence": [
+        {
+          "attribute": "ram_gb",
+          "listing_title": "16",
+          "listing_description": null,
+          "catalogue": "16"
+        },
+        {
+          "attribute": "storage_gb",
+          "listing_title": "1024",
+          "listing_description": null,
+          "catalogue": "1024"
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Graphite",
+          "listing_description": null,
+          "catalogue": "Graphite"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Tenvio",
+          "listing_description": null,
+          "catalogue": "Tenvio"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Slate N7",
+          "listing_description": null,
+          "catalogue": "Slate N7"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Laptop",
+          "catalogue": "Laptop"
+        }
+      ],
+      "reason": "Every detail matches P0042",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Link this listing to P0042",
+      "requires_human_review": false,
+      "tool_calls": 3
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "ram_gb = 16, storage_gb = 1024, color = Graphite, brand = Tenvio, model = Slate N7, category = Laptop",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Tenvio Slate N7 Graphite",
+        "why": "This tool will retrieve similar products from the catalogue to check if this specific laptop is already listed.",
+        "pickedBy": "llm",
+        "result": "P0043 Tenvio Slate N7 Graphite 1024 GB storage 32 GB RAM; P0042 Tenvio Slate N7 Graphite 1024 GB storage 16 GB RAM; P0041 Tenvio Slate N7 Graphite 512 GB storage 16 GB RAM; P0046 Tenvio Slate N7 Air Graphite 512 GB storage 16 GB RAM; P0048 Tenvio Slate N7 Air Graphite 1024 GB storage 32 GB RAM",
+        "ms": 11
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0043, P0042, P0041, P0046, P0048",
+        "why": "We need to verify if any of the found products match our specific listing's RAM and storage configuration.}",
+        "pickedBy": "llm",
+        "result": "P0043: 1 different, 0 missing; P0042: 0 different, 0 missing; P0041: 1 different, 0 missing; P0046: 2 different, 0 missing; P0048: 2 different, 0 missing",
+        "ms": 0
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D24821",
+      "title": "Auralis Nimbus R6 | Ivory, wired connection",
+      "description": "Headphones, model Nimbus R6, active noise cancelling."
+    },
+    "result": {
+      "listing_id": "D24821",
+      "decision": "NEW_PRODUCT",
+      "product_id": "",
+      "family_id": "",
+      "candidate_products": [],
+      "evidence": [
+        {
+          "attribute": "connectivity",
+          "listing_title": "Wired",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Ivory",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Auralis",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Nimbus R6",
+          "listing_description": "Nimbus R6",
+          "catalogue": null
+        },
+        {
+          "attribute": "noise_cancellation",
+          "listing_title": null,
+          "listing_description": "ANC",
+          "catalogue": null
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Headphones",
+          "catalogue": null
+        }
+      ],
+      "reason": "Auralis Nimbus R6 is not in the catalogue",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Create a new product in the catalogue",
+      "requires_human_review": false,
+      "tool_calls": 3
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "connectivity = Wired, color = Ivory, brand = Auralis, model = Nimbus R6, noise_cancellation = ANC, category = Headphones, model = Nimbus R6",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Auralis Nimbus R6 Ivory",
+        "why": "Searching by brand, model, and color is the most direct way to find if this exact product exists in our catalogue.",
+        "pickedBy": "llm",
+        "result": "P0094 Auralis Wave B2 Ivory Bluetooth ANC; P0095 Auralis Wave B2 Ivory Wired ANC; P0093 Auralis Wave B2 Ivory Bluetooth No ANC; P0099 Auralis Wave B2 Max Ivory Bluetooth ANC; P0100 Auralis Wave B2 Max Ivory Wired No ANC",
+        "ms": 6
+      },
+      {
+        "tool": "search_product_family",
+        "input": "Auralis Nimbus R6",
+        "why": "The specific model 'Nimbus R6' was not found in the general search, so I need to find all versions of this product family. ",
+        "pickedBy": "llm",
+        "result": "Auralis Wave B2: P0094, P0093, P0091, P0092, P0095",
+        "ms": 12
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D42553",
+      "title": "Arvexa Forge L16 - Graphite, 512 GB storage, 32GB memory",
+      "description": "Laptop. color: Silver."
+    },
+    "result": {
+      "listing_id": "D42553",
+      "decision": "DATA_CONFLICT",
+      "product_id": "",
+      "family_id": "F008",
+      "candidate_products": [
+        "P0037",
+        "P0039"
+      ],
+      "evidence": [
+        {
+          "attribute": "ram_gb",
+          "listing_title": "32",
+          "listing_description": null,
+          "catalogue": "32"
+        },
+        {
+          "attribute": "storage_gb",
+          "listing_title": "512",
+          "listing_description": null,
+          "catalogue": "512"
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Graphite",
+          "listing_description": "Silver",
+          "catalogue": "Graphite"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Arvexa",
+          "listing_description": null,
+          "catalogue": "Arvexa"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Forge L16",
+          "listing_description": null,
+          "catalogue": "Forge L16"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Laptop",
+          "catalogue": "Laptop"
+        }
+      ],
+      "reason": "The listing gives two answers for color (Graphite or Silver)",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Ask the seller which detail is correct",
+      "requires_human_review": true,
+      "tool_calls": 2
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "ram_gb = 32, storage_gb = 512, color = Graphite, brand = Arvexa, model = Forge L16, category = Laptop, color = Silver",
+        "ms": 1
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Arvexa Forge L16 Graphite Silver",
+        "why": "The listing contains conflicting color information, so searching by all attributes will find the closest matching products to compare against. ",
+        "pickedBy": "llm",
+        "result": "P0037 Arvexa Forge L16 Graphite 512 GB storage 32 GB RAM; P0036 Arvexa Forge L16 Graphite 512 GB storage 16 GB RAM; P0038 Arvexa Forge L16 Graphite 1024 GB storage 32 GB RAM; P0026 Arvexa Forge L14 Graphite 512 GB storage 16 GB RAM; P0039 Arvexa Forge L16 Silver 512 GB storage 32 GB RAM",
+        "ms": 3
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D12619",
+      "title": "Nivora Pulse X6 - Midnight Black, 128 GB storage, 8 GB RAM",
+      "description": "Nivora Pulse X5; Midnight Black, 128 GB storage, 8 GB RAM."
+    },
+    "result": {
+      "listing_id": "D12619",
+      "decision": "DATA_CONFLICT",
+      "product_id": "",
+      "family_id": "",
+      "candidate_products": [
+        "P0001",
+        "P0011"
+      ],
+      "evidence": [
+        {
+          "attribute": "ram_gb",
+          "listing_title": "8",
+          "listing_description": "8",
+          "catalogue": "8"
+        },
+        {
+          "attribute": "storage_gb",
+          "listing_title": "128",
+          "listing_description": "128",
+          "catalogue": "128"
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Midnight Black",
+          "listing_description": "Midnight Black",
+          "catalogue": "Midnight Black"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Nivora",
+          "listing_description": "Nivora",
+          "catalogue": "Nivora"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Pulse X6",
+          "listing_description": "Pulse X5",
+          "catalogue": "Pulse X5"
+        }
+      ],
+      "reason": "The listing gives two answers for model (Pulse X6 or Pulse X5)",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Ask the seller which detail is correct",
+      "requires_human_review": true,
+      "tool_calls": 4
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "ram_gb = 8, storage_gb = 128, color = Midnight Black, brand = Nivora, model = Pulse X6, ram_gb = 8, storage_gb = 128, color = Midnight Black, brand = Nivora, model = Pulse X5",
+        "ms": 0
+      },
+      {
+        "tool": "search_product_family",
+        "input": "Nivora Pulse X5",
+        "why": "The listing contains conflicting model names (X6 vs X5), so searching by brand and model will retrieve all versions of this product line to identify the correct match. ",
+        "pickedBy": "llm",
+        "result": "Nivora Pulse X5: P0004, P0003, P0005, P0002, P0001",
+        "ms": 9
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0004, P0003, P0005, P0002, P0001",
+        "why": "The listing contains conflicting model numbers (X6 vs X5), so I need to compare it against all available family members to find the correct match. ",
+        "pickedBy": "llm",
+        "result": "P0004: 2 different, 0 missing; P0003: 2 different, 0 missing; P0005: 4 different, 0 missing; P0002: 2 different, 0 missing; P0001: 1 different, 0 missing",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Nivora Pulse X6 Midnight Black 128 GB 8 GB",
+        "why": "The listing contains conflicting model numbers (X6 vs X5), so I need to search the general catalogue for products matching the specific attributes to find which one is correct. ",
+        "pickedBy": "llm",
+        "result": "P0011 Nivora Pulse X6 Midnight Black 128 GB storage 8 GB RAM; P0012 Nivora Pulse X6 Midnight Black 256 GB storage 8 GB RAM; P0001 Nivora Pulse X5 Midnight Black 128 GB storage 8 GB RAM; P0006 Nivora Pulse X5 Pro Midnight Black 128 GB storage 8 GB RAM; P0003 Nivora Pulse X5 Midnight Black 256 GB storage 8 GB RAM",
+        "ms": 5
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D10474",
+      "title": "Auralis Wave B2 - Ivory, wired connection",
+      "description": "Headphones with without active noise cancellation. Ivory."
+    },
+    "result": {
+      "listing_id": "D10474",
+      "decision": "VARIANT_MATCH",
+      "product_id": "",
+      "family_id": "F019",
+      "candidate_products": [
+        "P0095",
+        "P0093",
+        "P0100"
+      ],
+      "evidence": [
+        {
+          "attribute": "connectivity",
+          "listing_title": "Wired",
+          "listing_description": null,
+          "catalogue": "Wired"
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Ivory",
+          "listing_description": "Ivory",
+          "catalogue": "Ivory"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Auralis",
+          "listing_description": null,
+          "catalogue": "Auralis"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Wave B2",
+          "listing_description": null,
+          "catalogue": "Wave B2"
+        },
+        {
+          "attribute": "noise_cancellation",
+          "listing_title": null,
+          "listing_description": "No ANC",
+          "catalogue": "ANC"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Headphones",
+          "catalogue": "Headphones"
+        }
+      ],
+      "reason": "We have Wave B2, but none of its 5 versions match these details",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Add this version to the product family",
+      "requires_human_review": false,
+      "tool_calls": 5
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "connectivity = Wired, color = Ivory, brand = Auralis, model = Wave B2, noise_cancellation = No ANC, category = Headphones, color = Ivory",
+        "ms": 1
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Auralis Wave B2 Ivory",
+        "why": "This tool will retrieve similar products from our catalogue to check if we already stock this specific item.",
+        "pickedBy": "llm",
+        "result": "P0094 Auralis Wave B2 Ivory Bluetooth ANC; P0095 Auralis Wave B2 Ivory Wired ANC; P0099 Auralis Wave B2 Max Ivory Bluetooth ANC; P0093 Auralis Wave B2 Ivory Bluetooth No ANC; P0100 Auralis Wave B2 Max Ivory Wired No ANC",
+        "ms": 3
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0094, P0095, P0099, P0093, P0100",
+        "why": "We need to verify if any of the found products match the listing's specific attributes like 'Wired' and 'No ANC'.",
+        "pickedBy": "llm",
+        "result": "P0094: 2 different, 0 missing; P0095: 1 different, 0 missing; P0099: 3 different, 0 missing; P0093: 1 different, 0 missing; P0100: 1 different, 0 missing",
+        "ms": 0
+      },
+      {
+        "tool": "search_product_family",
+        "input": "Auralis Wave B2",
+        "why": "The listing specifies 'wired connection' and 'No ANC', but previous searches returned only Bluetooth models, so I need to find the complete family of Wave B2 products to ensure no wired/no-ANC variant exists.",
+        "pickedBy": "llm",
+        "result": "Auralis Wave B2: P0094, P0093, P0091, P0092, P0095",
+        "ms": 10
+      },
+      {
+        "tool": "compare_products",
+        "input": "the products found so far",
+        "why": "Check the details against Wave B2",
+        "pickedBy": "code",
+        "result": "P0091: 3 different, 0 missing; P0092: 1 different, 0 missing",
+        "ms": 0
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D15191",
+      "title": "Arvexa Vista M24 Pro - Black",
+      "description": "Monitor. Black. Other specifications not supplied."
+    },
+    "result": {
+      "listing_id": "D15191",
+      "decision": "HUMAN_REVIEW",
+      "product_id": "",
+      "family_id": "F027",
+      "candidate_products": [
+        "P0132",
+        "P0131"
+      ],
+      "evidence": [
+        {
+          "attribute": "color",
+          "listing_title": "Black",
+          "listing_description": "Black",
+          "catalogue": "Black"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Arvexa",
+          "listing_description": null,
+          "catalogue": "Arvexa"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Vista M24 Pro",
+          "listing_description": null,
+          "catalogue": "Vista M24 Pro"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Monitor",
+          "catalogue": "Monitor"
+        }
+      ],
+      "reason": "The listing doesn't say: resolution, refresh_hz",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Send to a person. The listing doesn't say: resolution, refresh_hz",
+      "requires_human_review": true,
+      "tool_calls": 2
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "color = Black, brand = Arvexa, model = Vista M24 Pro, category = Monitor, color = Black",
+        "ms": 1
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Arvexa Vista M24 Pro Black",
+        "why": "This tool will retrieve the closest matching products from our catalogue to check for an existing listing.",
+        "pickedBy": "llm",
+        "result": "P0132 Arvexa Vista M24 Pro Black QHD 75 Hz refresh; P0126 Arvexa Vista M24 Black FHD 75 Hz refresh; P0131 Arvexa Vista M24 Pro Black FHD 144 Hz refresh; P0127 Arvexa Vista M24 Black QHD 144 Hz refresh; P0138 Arvexa Vista M27 Black QHD 75 Hz refresh",
+        "ms": 5
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D93597",
+      "title": "Auralis Wave B2 Max - wired connection",
+      "description": "Headphones. wired connection. Other specifications not supplied."
+    },
+    "result": {
+      "listing_id": "D93597",
+      "decision": "HUMAN_REVIEW",
+      "product_id": "",
+      "family_id": "F020",
+      "candidate_products": [
+        "P0097"
+      ],
+      "evidence": [
+        {
+          "attribute": "connectivity",
+          "listing_title": "Wired",
+          "listing_description": "Wired",
+          "catalogue": "Wired"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Auralis",
+          "listing_description": null,
+          "catalogue": "Auralis"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Wave B2 Max",
+          "listing_description": null,
+          "catalogue": "Wave B2 Max"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Headphones",
+          "catalogue": "Headphones"
+        }
+      ],
+      "reason": "The listing doesn't say: color, noise_cancellation",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Send to a person. The listing doesn't say: color, noise_cancellation",
+      "requires_human_review": true,
+      "tool_calls": 2
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "connectivity = Wired, brand = Auralis, model = Wave B2 Max, connectivity = Wired, category = Headphones",
+        "ms": 1
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Auralis Wave B2 Max",
+        "why": "This tool will search the catalogue for products matching the specific brand and model found in the listing.",
+        "pickedBy": "llm",
+        "result": "P0099 Auralis Wave B2 Max Ivory Bluetooth ANC; P0097 Auralis Wave B2 Max Charcoal Wired ANC; P0096 Auralis Wave B2 Max Charcoal Bluetooth No ANC; P0098 Auralis Wave B2 Max Ivory Bluetooth No ANC; P0091 Auralis Wave B2 Charcoal Bluetooth ANC",
+        "ms": 8
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D27299",
+      "title": "Tenvio Arc A2 Max - Sand, 46 mm case",
+      "description": "Smartwatch with Bluetooth. Sand."
+    },
+    "result": {
+      "listing_id": "D27299",
+      "decision": "VARIANT_MATCH",
+      "product_id": "",
+      "family_id": "F025",
+      "candidate_products": [
+        "P0125",
+        "P0124",
+        "P0119"
+      ],
+      "evidence": [
+        {
+          "attribute": "size_mm",
+          "listing_title": "46",
+          "listing_description": null,
+          "catalogue": "46"
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Sand",
+          "listing_description": "Sand",
+          "catalogue": "Sand"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Tenvio",
+          "listing_description": null,
+          "catalogue": "Tenvio"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Arc A2 Max",
+          "listing_description": null,
+          "catalogue": "Arc A2 Max"
+        },
+        {
+          "attribute": "connectivity",
+          "listing_title": null,
+          "listing_description": "Bluetooth",
+          "catalogue": "LTE"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Smartwatch",
+          "catalogue": "Smartwatch"
+        }
+      ],
+      "reason": "We have Arc A2 Max, but none of its 5 versions match these details",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Add this version to the product family",
+      "requires_human_review": false,
+      "tool_calls": 5
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "size_mm = 46, color = Sand, brand = Tenvio, model = Arc A2 Max, connectivity = Bluetooth, category = Smartwatch, color = Sand",
+        "ms": 1
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Tenvio Arc A2 Max Sand",
+        "why": "This tool will retrieve similar products from our catalogue to check if we already stock this specific smartwatch.",
+        "pickedBy": "llm",
+        "result": "P0125 Tenvio Arc A2 Max Sand 46 mm case LTE; P0124 Tenvio Arc A2 Max Sand 42 mm case Bluetooth; P0120 Tenvio Arc A2 Sand 46 mm case LTE; P0118 Tenvio Arc A2 Sand 42 mm case LTE; P0119 Tenvio Arc A2 Sand 46 mm case Bluetooth",
+        "ms": 5
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0125, P0124, P0120, P0118, P0119",
+        "why": "This tool directly checks if any of the previously found products match the listing's specific attributes.",
+        "pickedBy": "llm",
+        "result": "P0125: 1 different, 0 missing; P0124: 1 different, 0 missing; P0120: 2 different, 0 missing; P0118: 3 different, 0 missing; P0119: 1 different, 0 missing",
+        "ms": 0
+      },
+      {
+        "tool": "search_product_family",
+        "input": "Tenvio Arc A2 Max",
+        "why": "The listing specifies 'Bluetooth' but the closest catalogue results include LTE models, so I need to find all versions of this model to ensure a complete match.",
+        "pickedBy": "llm",
+        "result": "Tenvio Arc A2 Max: P0121, P0124, P0122, P0123, P0125",
+        "ms": 2
+      },
+      {
+        "tool": "compare_products",
+        "input": "the products found so far",
+        "why": "Check the details against Arc A2 Max",
+        "pickedBy": "code",
+        "result": "P0121: 3 different, 0 missing; P0122: 1 different, 0 missing; P0123: 2 different, 0 missing",
+        "ms": 1
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D64624",
+      "title": "Strideon Tempo W3 - Sand, 46 mm case, Bluetooth",
+      "description": "Smartwatch. color: Black."
+    },
+    "result": {
+      "listing_id": "D64624",
+      "decision": "DATA_CONFLICT",
+      "product_id": "",
+      "family_id": "F021",
+      "candidate_products": [
+        "P0105"
+      ],
+      "evidence": [
+        {
+          "attribute": "connectivity",
+          "listing_title": "Bluetooth",
+          "listing_description": null,
+          "catalogue": "Bluetooth"
+        },
+        {
+          "attribute": "size_mm",
+          "listing_title": "46",
+          "listing_description": null,
+          "catalogue": "46"
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Sand",
+          "listing_description": "Black",
+          "catalogue": "Sand"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Strideon",
+          "listing_description": null,
+          "catalogue": "Strideon"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Tempo W3",
+          "listing_description": null,
+          "catalogue": "Tempo W3"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Smartwatch",
+          "catalogue": "Smartwatch"
+        }
+      ],
+      "reason": "The listing gives two answers for color (Sand or Black)",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Ask the seller which detail is correct",
+      "requires_human_review": true,
+      "tool_calls": 2
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "connectivity = Bluetooth, size_mm = 46, color = Sand, brand = Strideon, model = Tempo W3, category = Smartwatch, color = Black",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Strideon Tempo W3 Smartwatch Sand Black",
+        "why": "The listing contains conflicting color information (Sand vs Black), so searching by all attributes will find the closest matching products to compare against. ",
+        "pickedBy": "llm",
+        "result": "P0103 Strideon Tempo W3 Sand 42 mm case Bluetooth; P0105 Strideon Tempo W3 Sand 46 mm case Bluetooth; P0104 Strideon Tempo W3 Sand 42 mm case LTE; P0101 Strideon Tempo W3 Black 42 mm case Bluetooth; P0110 Strideon Tempo W3 Pro Sand 46 mm case Bluetooth",
+        "ms": 9
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D13868",
+      "title": "Auralis Ember Z6 | Charcoal, BT wireless",
+      "description": "Headphones, model Ember Z6, without active noise cancellation."
+    },
+    "result": {
+      "listing_id": "D13868",
+      "decision": "NEW_PRODUCT",
+      "product_id": "",
+      "family_id": "",
+      "candidate_products": [],
+      "evidence": [
+        {
+          "attribute": "connectivity",
+          "listing_title": "Bluetooth",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Charcoal",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Auralis",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Ember Z6",
+          "listing_description": "Ember Z6",
+          "catalogue": null
+        },
+        {
+          "attribute": "noise_cancellation",
+          "listing_title": null,
+          "listing_description": "No ANC",
+          "catalogue": null
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Headphones",
+          "catalogue": null
+        }
+      ],
+      "reason": "Auralis Ember Z6 is not in the catalogue",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Create a new product in the catalogue",
+      "requires_human_review": false,
+      "tool_calls": 3
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "connectivity = Bluetooth, color = Charcoal, brand = Auralis, model = Ember Z6, noise_cancellation = No ANC, category = Headphones, model = Ember Z6",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Auralis Ember Z6 Charcoal",
+        "why": "Search the catalogue directly using the specific brand, model, and color to find if this exact product exists.",
+        "pickedBy": "llm",
+        "result": "P0092 Auralis Wave B2 Charcoal Wired No ANC; P0097 Auralis Wave B2 Max Charcoal Wired ANC; P0091 Auralis Wave B2 Charcoal Bluetooth ANC; P0096 Auralis Wave B2 Max Charcoal Bluetooth No ANC; P0077 Sonvex Echo H40 Charcoal Wired ANC",
+        "ms": 2
+      },
+      {
+        "tool": "search_product_family",
+        "input": "Auralis Ember Z6",
+        "why": "The specific model Ember Z6 was not found in the general search, so searching its product family will reveal all available versions of this exact model. ",
+        "pickedBy": "llm",
+        "result": "Auralis Wave B2: P0094, P0093, P0091, P0092, P0095",
+        "ms": 3
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D78676",
+      "title": "Strideon Tempo W3 Pro - Sand, 46 mm case, Bluetooth",
+      "description": "Smartwatch. color: Black."
+    },
+    "result": {
+      "listing_id": "D78676",
+      "decision": "DATA_CONFLICT",
+      "product_id": "",
+      "family_id": "F022",
+      "candidate_products": [
+        "P0110"
+      ],
+      "evidence": [
+        {
+          "attribute": "connectivity",
+          "listing_title": "Bluetooth",
+          "listing_description": null,
+          "catalogue": "Bluetooth"
+        },
+        {
+          "attribute": "size_mm",
+          "listing_title": "46",
+          "listing_description": null,
+          "catalogue": "46"
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Sand",
+          "listing_description": "Black",
+          "catalogue": "Sand"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Strideon",
+          "listing_description": null,
+          "catalogue": "Strideon"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Tempo W3 Pro",
+          "listing_description": null,
+          "catalogue": "Tempo W3 Pro"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Smartwatch",
+          "catalogue": "Smartwatch"
+        }
+      ],
+      "reason": "The listing gives two answers for color (Sand or Black)",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Ask the seller which detail is correct",
+      "requires_human_review": true,
+      "tool_calls": 2
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "connectivity = Bluetooth, size_mm = 46, color = Sand, brand = Strideon, model = Tempo W3 Pro, category = Smartwatch, color = Black",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Strideon Tempo W3 Pro Sand Black",
+        "why": "The listing contains conflicting color information (Sand vs Black), so searching by all attributes will identify which catalog products match the description.}",
+        "pickedBy": "llm",
+        "result": "P0109 Strideon Tempo W3 Pro Sand 42 mm case LTE; P0110 Strideon Tempo W3 Pro Sand 46 mm case Bluetooth; P0104 Strideon Tempo W3 Sand 42 mm case LTE; P0107 Strideon Tempo W3 Pro Black 42 mm case LTE; P0103 Strideon Tempo W3 Sand 42 mm case Bluetooth",
+        "ms": 5
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D89725",
+      "title": "Tenvio Slate N7 - Silver, 512 GB storage, 32GB memory",
+      "description": "Laptop. color: Graphite."
+    },
+    "result": {
+      "listing_id": "D89725",
+      "decision": "DATA_CONFLICT",
+      "product_id": "",
+      "family_id": "F009",
+      "candidate_products": [
+        "P0044"
+      ],
+      "evidence": [
+        {
+          "attribute": "ram_gb",
+          "listing_title": "32",
+          "listing_description": null,
+          "catalogue": "32"
+        },
+        {
+          "attribute": "storage_gb",
+          "listing_title": "512",
+          "listing_description": null,
+          "catalogue": "512"
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Silver",
+          "listing_description": "Graphite",
+          "catalogue": "Silver"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Tenvio",
+          "listing_description": null,
+          "catalogue": "Tenvio"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Slate N7",
+          "listing_description": null,
+          "catalogue": "Slate N7"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Laptop",
+          "catalogue": "Laptop"
+        }
+      ],
+      "reason": "The listing gives two answers for color (Silver or Graphite)",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Ask the seller which detail is correct",
+      "requires_human_review": true,
+      "tool_calls": 2
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "ram_gb = 32, storage_gb = 512, color = Silver, brand = Tenvio, model = Slate N7, category = Laptop, color = Graphite",
+        "ms": 1
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Tenvio Slate N7 Silver Graphite",
+        "why": "The listing contains conflicting color information, so searching by all attributes will find the closest matching products to compare against.",
+        "pickedBy": "llm",
+        "result": "P0042 Tenvio Slate N7 Graphite 1024 GB storage 16 GB RAM; P0043 Tenvio Slate N7 Graphite 1024 GB storage 32 GB RAM; P0041 Tenvio Slate N7 Graphite 512 GB storage 16 GB RAM; P0044 Tenvio Slate N7 Silver 512 GB storage 32 GB RAM; P0045 Tenvio Slate N7 Silver 1024 GB storage 16 GB RAM",
+        "ms": 9
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D49315",
+      "title": "Pixora Flare J1 | White, 1440p",
+      "description": "Monitor, model Flare J1, 75Hz."
+    },
+    "result": {
+      "listing_id": "D49315",
+      "decision": "NEW_PRODUCT",
+      "product_id": "",
+      "family_id": "",
+      "candidate_products": [],
+      "evidence": [
+        {
+          "attribute": "resolution",
+          "listing_title": "QHD",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "color",
+          "listing_title": "White",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Pixora",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Flare J1",
+          "listing_description": "Flare J1",
+          "catalogue": null
+        },
+        {
+          "attribute": "refresh_hz",
+          "listing_title": null,
+          "listing_description": "75",
+          "catalogue": null
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Monitor",
+          "catalogue": null
+        }
+      ],
+      "reason": "Pixora Flare J1 is not in the catalogue",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Create a new product in the catalogue",
+      "requires_human_review": false,
+      "tool_calls": 3
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "resolution = QHD, color = White, brand = Pixora, model = Flare J1, refresh_hz = 75, category = Monitor, model = Flare J1",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Pixora Flare J1 White QHD",
+        "why": "Search the catalogue for products matching the specific brand, model, and specs to see if we already have this item.",
+        "pickedBy": "llm",
+        "result": "P0145 Pixora Frame Q5 White QHD 144 Hz refresh; P0150 Pixora Frame Q5 Plus White QHD 75 Hz refresh; P0143 Pixora Frame Q5 White FHD 75 Hz refresh; P0148 Pixora Frame Q5 Plus White FHD 75 Hz refresh; P0142 Pixora Frame Q5 Black QHD 75 Hz refresh",
+        "ms": 8
+      },
+      {
+        "tool": "search_product_family",
+        "input": "Pixora Flare J1",
+        "why": "The specific model 'Flare J1' was not found in the general search, so searching its product family will reveal all variants including the exact match. ",
+        "pickedBy": "llm",
+        "result": "Pixora Frame Q5: P0143, P0142, P0141, P0144, P0145",
+        "ms": 2
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D23543",
+      "title": "Auralis Wave B2 - Charcoal, wired connection, without active noise cancellation",
+      "description": "Auralis Wave B2 Max; Charcoal, wired connection, without active noise cancellation."
+    },
+    "result": {
+      "listing_id": "D23543",
+      "decision": "DATA_CONFLICT",
+      "product_id": "",
+      "family_id": "",
+      "candidate_products": [
+        "P0092"
+      ],
+      "evidence": [
+        {
+          "attribute": "noise_cancellation",
+          "listing_title": "No ANC",
+          "listing_description": "No ANC",
+          "catalogue": "No ANC"
+        },
+        {
+          "attribute": "connectivity",
+          "listing_title": "Wired",
+          "listing_description": "Wired",
+          "catalogue": "Wired"
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Charcoal",
+          "listing_description": "Charcoal",
+          "catalogue": "Charcoal"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Auralis",
+          "listing_description": "Auralis",
+          "catalogue": "Auralis"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Wave B2",
+          "listing_description": "Wave B2 Max",
+          "catalogue": "Wave B2"
+        }
+      ],
+      "reason": "The listing gives two answers for model (Wave B2 or Wave B2 Max)",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Ask the seller which detail is correct",
+      "requires_human_review": true,
+      "tool_calls": 2
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "noise_cancellation = No ANC, connectivity = Wired, color = Charcoal, brand = Auralis, model = Wave B2, noise_cancellation = No ANC, connectivity = Wired, color = Charcoal, brand = Auralis, model = Wave B2 Max",
+        "ms": 1
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Auralis Wave B2 Charcoal wired",
+        "why": "The listing contains conflicting model names (Wave B2 vs Wave B2 Max), so searching by brand, color, and connectivity will retrieve all potential matches for comparison. ",
+        "pickedBy": "llm",
+        "result": "P0092 Auralis Wave B2 Charcoal Wired No ANC; P0097 Auralis Wave B2 Max Charcoal Wired ANC; P0091 Auralis Wave B2 Charcoal Bluetooth ANC; P0095 Auralis Wave B2 Ivory Wired ANC; P0096 Auralis Wave B2 Max Charcoal Bluetooth No ANC",
+        "ms": 3
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D28077",
+      "title": "Niovra Pulse X6 | Midnight Black",
+      "description": "Smartphone. Nivora model Pulse X6; 128 GB storage; 8 GB RAM."
+    },
+    "result": {
+      "listing_id": "D28077",
+      "decision": "EXACT_MATCH",
+      "product_id": "P0011",
+      "family_id": "F003",
+      "candidate_products": [
+        "P0011"
+      ],
+      "evidence": [
+        {
+          "attribute": "color",
+          "listing_title": "Midnight Black",
+          "listing_description": null,
+          "catalogue": "Midnight Black"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Nivora",
+          "listing_description": "Nivora",
+          "catalogue": "Nivora"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Pulse X6",
+          "listing_description": "Pulse X6",
+          "catalogue": "Pulse X6"
+        },
+        {
+          "attribute": "ram_gb",
+          "listing_title": null,
+          "listing_description": "8",
+          "catalogue": "8"
+        },
+        {
+          "attribute": "storage_gb",
+          "listing_title": null,
+          "listing_description": "128",
+          "catalogue": "128"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Smartphone",
+          "catalogue": "Smartphone"
+        }
+      ],
+      "reason": "Every detail matches P0011",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Link this listing to P0011",
+      "requires_human_review": false,
+      "tool_calls": 3
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "color = Midnight Black, brand = Nivora, model = Pulse X6, ram_gb = 8, storage_gb = 128, category = Smartphone, brand = Nivora, model = Pulse X6",
+        "ms": 1
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Nivora Pulse X6 Midnight Black",
+        "why": "This tool will retrieve similar products from our catalogue to check if we already stock this specific smartphone.",
+        "pickedBy": "llm",
+        "result": "P0011 Nivora Pulse X6 Midnight Black 128 GB storage 8 GB RAM; P0012 Nivora Pulse X6 Midnight Black 256 GB storage 8 GB RAM; P0013 Nivora Pulse X6 Midnight Black 256 GB storage 12 GB RAM; P0003 Nivora Pulse X5 Midnight Black 256 GB storage 8 GB RAM; P0001 Nivora Pulse X5 Midnight Black 128 GB storage 8 GB RAM",
+        "ms": 6
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0011, P0012, P0013, P0003, P0001",
+        "why": "This tool directly checks if the listing matches any of the previously found products without needing to search again.",
+        "pickedBy": "llm",
+        "result": "P0011: 0 different, 0 missing; P0012: 1 different, 0 missing; P0013: 2 different, 0 missing; P0003: 2 different, 0 missing; P0001: 1 different, 0 missing",
+        "ms": 0
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D37361",
+      "title": "Auralis Wave B2 Max - Charcoal, BT wireless",
+      "description": "Headphones with active noise cancelling. Charcoal."
+    },
+    "result": {
+      "listing_id": "D37361",
+      "decision": "VARIANT_MATCH",
+      "product_id": "",
+      "family_id": "F020",
+      "candidate_products": [
+        "P0097",
+        "P0091",
+        "P0096"
+      ],
+      "evidence": [
+        {
+          "attribute": "connectivity",
+          "listing_title": "Bluetooth",
+          "listing_description": null,
+          "catalogue": "Wired"
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Charcoal",
+          "listing_description": "Charcoal",
+          "catalogue": "Charcoal"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Auralis",
+          "listing_description": null,
+          "catalogue": "Auralis"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Wave B2 Max",
+          "listing_description": null,
+          "catalogue": "Wave B2 Max"
+        },
+        {
+          "attribute": "noise_cancellation",
+          "listing_title": null,
+          "listing_description": "ANC",
+          "catalogue": "ANC"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Headphones",
+          "catalogue": "Headphones"
+        }
+      ],
+      "reason": "We have Wave B2 Max, but none of its 5 versions match these details",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Add this version to the product family",
+      "requires_human_review": false,
+      "tool_calls": 5
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "connectivity = Bluetooth, color = Charcoal, brand = Auralis, model = Wave B2 Max, noise_cancellation = ANC, category = Headphones, color = Charcoal",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Auralis Wave B2 Max Charcoal",
+        "why": "This tool will search the catalogue for products matching the specific brand, model, and color to see if we already have this item. ",
+        "pickedBy": "llm",
+        "result": "P0097 Auralis Wave B2 Max Charcoal Wired ANC; P0091 Auralis Wave B2 Charcoal Bluetooth ANC; P0096 Auralis Wave B2 Max Charcoal Bluetooth No ANC; P0092 Auralis Wave B2 Charcoal Wired No ANC; P0099 Auralis Wave B2 Max Ivory Bluetooth ANC",
+        "ms": 5
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0097, P0091, P0096, P0092, P0099",
+        "why": "We must verify if any found product matches the listing's specific features like Bluetooth connectivity and ANC status. ",
+        "pickedBy": "llm",
+        "result": "P0097: 1 different, 0 missing; P0091: 1 different, 0 missing; P0096: 1 different, 0 missing; P0092: 3 different, 0 missing; P0099: 1 different, 0 missing",
+        "ms": 0
+      },
+      {
+        "tool": "search_product_family",
+        "input": "Auralis Wave B2 Max",
+        "why": "To ensure we have every possible version of this specific model before comparing them against the listing.",
+        "pickedBy": "llm",
+        "result": "Auralis Wave B2 Max: P0098, P0100, P0096, P0099, P0097",
+        "ms": 9
+      },
+      {
+        "tool": "compare_products",
+        "input": "the products found so far",
+        "why": "Check the details against Wave B2 Max",
+        "pickedBy": "code",
+        "result": "P0098: 2 different, 0 missing; P0100: 3 different, 0 missing",
+        "ms": 0
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D29231",
+      "title": "Nivora Pulse X5 - Midnight Black, 256 GB storage, 8 GB RAM",
+      "description": "Nivora Pulse X6; Midnight Black, 256 GB storage, 8 GB RAM."
+    },
+    "result": {
+      "listing_id": "D29231",
+      "decision": "DATA_CONFLICT",
+      "product_id": "",
+      "family_id": "",
+      "candidate_products": [
+        "P0003",
+        "P0012"
+      ],
+      "evidence": [
+        {
+          "attribute": "ram_gb",
+          "listing_title": "8",
+          "listing_description": "8",
+          "catalogue": "8"
+        },
+        {
+          "attribute": "storage_gb",
+          "listing_title": "256",
+          "listing_description": "256",
+          "catalogue": "256"
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Midnight Black",
+          "listing_description": "Midnight Black",
+          "catalogue": "Midnight Black"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Nivora",
+          "listing_description": "Nivora",
+          "catalogue": "Nivora"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Pulse X5",
+          "listing_description": "Pulse X6",
+          "catalogue": "Pulse X5"
+        }
+      ],
+      "reason": "The listing gives two answers for model (Pulse X5 or Pulse X6)",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Ask the seller which detail is correct",
+      "requires_human_review": true,
+      "tool_calls": 4
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "ram_gb = 8, storage_gb = 256, color = Midnight Black, brand = Nivora, model = Pulse X5, ram_gb = 8, storage_gb = 256, color = Midnight Black, brand = Nivora, model = Pulse X6",
+        "ms": 1
+      },
+      {
+        "tool": "search_product_family",
+        "input": "Nivora Pulse X5",
+        "why": "The listing contains conflicting model numbers (X5 vs X6), so searching by brand and model will retrieve all versions of this product line to identify the correct match. ",
+        "pickedBy": "llm",
+        "result": "Nivora Pulse X5: P0004, P0003, P0005, P0002, P0001",
+        "ms": 3
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0004, P0003, P0005, P0002, P0001",
+        "why": "The listing contains conflicting model numbers (X5 vs X6) and attributes, so I need to compare it against all found products to identify which one matches the intended specifications. ",
+        "pickedBy": "llm",
+        "result": "P0004: 2 different, 0 missing; P0003: 0 different, 0 missing; P0005: 2 different, 0 missing; P0002: 2 different, 0 missing; P0001: 1 different, 0 missing",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Nivora Pulse X5 Midnight Black 256 GB 8 GB RAM",
+        "why": "The listing contains conflicting model numbers (X5 vs X6) and attributes, so I need to search the full catalogue for all matching products to identify which one is correct. ",
+        "pickedBy": "llm",
+        "result": "P0003 Nivora Pulse X5 Midnight Black 256 GB storage 8 GB RAM; P0012 Nivora Pulse X6 Midnight Black 256 GB storage 8 GB RAM; P0001 Nivora Pulse X5 Midnight Black 128 GB storage 8 GB RAM; P0006 Nivora Pulse X5 Pro Midnight Black 128 GB storage 8 GB RAM; P0008 Nivora Pulse X5 Pro Midnight Black 256 GB storage 12 GB RAM",
+        "ms": 10
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D99315",
+      "title": "Frame Q5 Plus / Pixora / 144Hz / 1080p / White",
+      "description": "Brand: Pixora. Monitor in White."
+    },
+    "result": {
+      "listing_id": "D99315",
+      "decision": "EXACT_MATCH",
+      "product_id": "P0149",
+      "family_id": "F030",
+      "candidate_products": [
+        "P0149"
+      ],
+      "evidence": [
+        {
+          "attribute": "resolution",
+          "listing_title": "FHD",
+          "listing_description": null,
+          "catalogue": "FHD"
+        },
+        {
+          "attribute": "refresh_hz",
+          "listing_title": "144",
+          "listing_description": null,
+          "catalogue": "144"
+        },
+        {
+          "attribute": "color",
+          "listing_title": "White",
+          "listing_description": "White",
+          "catalogue": "White"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Pixora",
+          "listing_description": "Pixora",
+          "catalogue": "Pixora"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Frame Q5 Plus",
+          "listing_description": null,
+          "catalogue": "Frame Q5 Plus"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Monitor",
+          "catalogue": "Monitor"
+        }
+      ],
+      "reason": "Every detail matches P0149",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Link this listing to P0149",
+      "requires_human_review": false,
+      "tool_calls": 3
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "resolution = FHD, refresh_hz = 144, color = White, brand = Pixora, model = Frame Q5 Plus, category = Monitor, color = White, brand = Pixora",
+        "ms": 1
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Frame Q5 Plus Pixora White",
+        "why": "This will retrieve similar products from the catalogue to check for an exact match.",
+        "pickedBy": "llm",
+        "result": "P0148 Pixora Frame Q5 Plus White FHD 75 Hz refresh; P0150 Pixora Frame Q5 Plus White QHD 75 Hz refresh; P0149 Pixora Frame Q5 Plus White FHD 144 Hz refresh; P0143 Pixora Frame Q5 White FHD 75 Hz refresh; P0145 Pixora Frame Q5 White QHD 144 Hz refresh",
+        "ms": 9
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0148, P0150, P0149, P0143, P0145",
+        "why": "We need to verify if the specific listing matches any of the found products by comparing their attributes.",
+        "pickedBy": "llm",
+        "result": "P0148: 1 different, 0 missing; P0150: 2 different, 0 missing; P0149: 0 different, 0 missing; P0143: 2 different, 0 missing; P0145: 2 different, 0 missing",
+        "ms": 0
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D54893",
+      "title": "Strideon Tempo W3",
+      "description": "Smartwatch. LTE. Other specifications not supplied."
+    },
+    "result": {
+      "listing_id": "D54893",
+      "decision": "HUMAN_REVIEW",
+      "product_id": "",
+      "family_id": "F021",
+      "candidate_products": [
+        "P0102",
+        "P0104"
+      ],
+      "evidence": [
+        {
+          "attribute": "brand",
+          "listing_title": "Strideon",
+          "listing_description": null,
+          "catalogue": "Strideon"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Tempo W3",
+          "listing_description": null,
+          "catalogue": "Tempo W3"
+        },
+        {
+          "attribute": "connectivity",
+          "listing_title": null,
+          "listing_description": "LTE",
+          "catalogue": "LTE"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Smartwatch",
+          "catalogue": "Smartwatch"
+        }
+      ],
+      "reason": "The listing doesn't say: color, size_mm",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Send to a person. The listing doesn't say: color, size_mm",
+      "requires_human_review": true,
+      "tool_calls": 2
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "brand = Strideon, model = Tempo W3, connectivity = LTE, category = Smartwatch",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Strideon Tempo W3",
+        "why": "This tool will retrieve similar products from our catalogue to check if we already stock this specific smartwatch.",
+        "pickedBy": "llm",
+        "result": "P0102 Strideon Tempo W3 Black 46 mm case LTE; P0104 Strideon Tempo W3 Sand 42 mm case LTE; P0101 Strideon Tempo W3 Black 42 mm case Bluetooth; P0107 Strideon Tempo W3 Pro Black 42 mm case LTE; P0103 Strideon Tempo W3 Sand 42 mm case Bluetooth",
+        "ms": 5
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D52461",
+      "title": "Kestavo Atlas G9 | Graphite, 1 TB SSD",
+      "description": "Laptop, model Atlas G9, 32GB memory."
+    },
+    "result": {
+      "listing_id": "D52461",
+      "decision": "NEW_PRODUCT",
+      "product_id": "",
+      "family_id": "",
+      "candidate_products": [],
+      "evidence": [
+        {
+          "attribute": "storage_gb",
+          "listing_title": "1024",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Graphite",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Atlas G9",
+          "listing_description": "Atlas G9",
+          "catalogue": null
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Kestavo",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "ram_gb",
+          "listing_title": null,
+          "listing_description": "32",
+          "catalogue": null
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Laptop",
+          "catalogue": null
+        }
+      ],
+      "reason": "Kestavo Atlas G9 is not in the catalogue",
+      "confidence_level": "medium",
+      "confidence_reason": "We have never seen this brand before",
+      "recommended_action": "Create a new product in the catalogue",
+      "requires_human_review": false,
+      "tool_calls": 4
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "storage_gb = 1024, color = Graphite, model = Atlas G9, brand = Kestavo, ram_gb = 32, category = Laptop, model = Atlas G9",
+        "ms": 1
+      },
+      {
+        "tool": "search_product_family",
+        "input": "Kestavo Atlas G9",
+        "why": "This will retrieve all existing versions of this specific laptop model to check for a match.",
+        "pickedBy": "llm",
+        "result": "Strideon Tempo W4: P0113, P0115, P0112, P0114, P0111",
+        "ms": 6
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0113, P0115, P0112, P0114, P0111",
+        "why": "We need to verify if any of the previously found products match the specific listing attributes before searching again.",
+        "pickedBy": "llm",
+        "result": "P0113: 3 different, 2 missing; P0115: 3 different, 2 missing; P0112: 3 different, 2 missing; P0114: 3 different, 2 missing; P0111: 3 different, 2 missing",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Kestavo Atlas G9 Graphite",
+        "why": "The previous family search returned unrelated Strideon products, so a direct catalogue search with specific attributes is needed to find the exact item. ",
+        "pickedBy": "llm",
+        "result": "P0038 Arvexa Forge L16 Graphite 1024 GB storage 32 GB RAM; P0037 Arvexa Forge L16 Graphite 512 GB storage 32 GB RAM; P0026 Arvexa Forge L14 Graphite 512 GB storage 16 GB RAM; P0041 Tenvio Slate N7 Graphite 512 GB storage 16 GB RAM; P0027 Arvexa Forge L14 Graphite 1024 GB storage 32 GB RAM",
+        "ms": 5
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D10781",
+      "title": "Pixora Frame Q5 Plus - White, 1440p, 75Hz",
+      "description": "Monitor. resolution: FHD."
+    },
+    "result": {
+      "listing_id": "D10781",
+      "decision": "DATA_CONFLICT",
+      "product_id": "",
+      "family_id": "F030",
+      "candidate_products": [
+        "P0148",
+        "P0150"
+      ],
+      "evidence": [
+        {
+          "attribute": "resolution",
+          "listing_title": "QHD",
+          "listing_description": "FHD",
+          "catalogue": "FHD"
+        },
+        {
+          "attribute": "refresh_hz",
+          "listing_title": "75",
+          "listing_description": null,
+          "catalogue": "75"
+        },
+        {
+          "attribute": "color",
+          "listing_title": "White",
+          "listing_description": null,
+          "catalogue": "White"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Pixora",
+          "listing_description": null,
+          "catalogue": "Pixora"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Frame Q5 Plus",
+          "listing_description": null,
+          "catalogue": "Frame Q5 Plus"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Monitor",
+          "catalogue": "Monitor"
+        }
+      ],
+      "reason": "The listing gives two answers for resolution (QHD or FHD)",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Ask the seller which detail is correct",
+      "requires_human_review": true,
+      "tool_calls": 2
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "resolution = QHD, refresh_hz = 75, color = White, brand = Pixora, model = Frame Q5 Plus, resolution = FHD, category = Monitor",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Pixora Frame Q5 Plus White",
+        "why": "The listing contains conflicting resolution details, so I need to find all similar products in our catalogue to identify which one matches the intended specifications. ",
+        "pickedBy": "llm",
+        "result": "P0148 Pixora Frame Q5 Plus White FHD 75 Hz refresh; P0150 Pixora Frame Q5 Plus White QHD 75 Hz refresh; P0149 Pixora Frame Q5 Plus White FHD 144 Hz refresh; P0143 Pixora Frame Q5 White FHD 75 Hz refresh; P0145 Pixora Frame Q5 White QHD 144 Hz refresh",
+        "ms": 6
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D56091",
+      "title": "Veylan Tab Z4 Pro",
+      "description": "Tablet. Space Grey. Other specifications not supplied."
+    },
+    "result": {
+      "listing_id": "D56091",
+      "decision": "HUMAN_REVIEW",
+      "product_id": "",
+      "family_id": "F015",
+      "candidate_products": [
+        "P0071",
+        "P0072"
+      ],
+      "evidence": [
+        {
+          "attribute": "brand",
+          "listing_title": "Veylan",
+          "listing_description": null,
+          "catalogue": "Veylan"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Tab Z4 Pro",
+          "listing_description": null,
+          "catalogue": "Tab Z4 Pro"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Tablet",
+          "catalogue": "Tablet"
+        },
+        {
+          "attribute": "color",
+          "listing_title": null,
+          "listing_description": "Space Grey",
+          "catalogue": "Space Grey"
+        }
+      ],
+      "reason": "The listing doesn't say: storage_gb, connectivity",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Send to a person. The listing doesn't say: storage_gb, connectivity",
+      "requires_human_review": true,
+      "tool_calls": 2
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "brand = Veylan, model = Tab Z4 Pro, category = Tablet, color = Space Grey",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Veylan Tab Z4 Pro Space Grey",
+        "why": "This tool will retrieve the closest matching products from our catalogue to check for an existing listing.",
+        "pickedBy": "llm",
+        "result": "P0071 Veylan Tab Z4 Pro Space Grey 64 GB storage 5G; P0067 Veylan Tab Z4 Space Grey 64 GB storage 5G; P0068 Veylan Tab Z4 Space Grey 128 GB storage 5G; P0072 Veylan Tab Z4 Pro Space Grey 128 GB storage Wi-Fi; P0066 Veylan Tab Z4 Space Grey 64 GB storage Wi-Fi",
+        "ms": 6
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D80785",
+      "title": "Veylan Quasar K9 | Ocean Blue, 256 GB storage",
+      "description": "Smartphone, model Quasar K9, 8 GB RAM."
+    },
+    "result": {
+      "listing_id": "D80785",
+      "decision": "NEW_PRODUCT",
+      "product_id": "",
+      "family_id": "",
+      "candidate_products": [],
+      "evidence": [
+        {
+          "attribute": "storage_gb",
+          "listing_title": "256",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Ocean Blue",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Veylan",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Quasar K9",
+          "listing_description": "Quasar K9",
+          "catalogue": null
+        },
+        {
+          "attribute": "ram_gb",
+          "listing_title": null,
+          "listing_description": "8",
+          "catalogue": null
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Smartphone",
+          "catalogue": null
+        }
+      ],
+      "reason": "Veylan Quasar K9 is not in the catalogue",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Create a new product in the catalogue",
+      "requires_human_review": false,
+      "tool_calls": 3
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "storage_gb = 256, color = Ocean Blue, brand = Veylan, model = Quasar K9, ram_gb = 8, category = Smartphone, model = Quasar K9",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Veylan Quasar K9 Ocean Blue",
+        "why": "Search by specific attributes to find similar products in the catalogue for comparison.",
+        "pickedBy": "llm",
+        "result": "P0018 Veylan Orbit S8 Ocean Blue 128 GB storage 8 GB RAM; P0020 Veylan Orbit S8 Ocean Blue 256 GB storage 8 GB RAM; P0023 Veylan Orbit S8 Plus Ocean Blue 128 GB storage 8 GB RAM; P0019 Veylan Orbit S8 Ocean Blue 128 GB storage 12 GB RAM; P0025 Veylan Orbit S8 Plus Ocean Blue 256 GB storage 12 GB RAM",
+        "ms": 5
+      },
+      {
+        "tool": "search_product_family",
+        "input": "Veylan Quasar K9",
+        "why": "The initial catalogue search only returned Orbit S8 models, so I need to find all versions of the specific Quasar K9 model to check for an exact match. ",
+        "pickedBy": "llm",
+        "result": "Veylan Orbit S8: P0016, P0020, P0019, P0017, P0018",
+        "ms": 6
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D81701",
+      "title": "Nivora Canvas T12 - Space Grey, 128G storage, Wi-Fi",
+      "description": "Tablet. storage gb: 64 GB storage."
+    },
+    "result": {
+      "listing_id": "D81701",
+      "decision": "DATA_CONFLICT",
+      "product_id": "",
+      "family_id": "F013",
+      "candidate_products": [
+        "P0061",
+        "P0062"
+      ],
+      "evidence": [
+        {
+          "attribute": "connectivity",
+          "listing_title": "Wi-Fi",
+          "listing_description": null,
+          "catalogue": "Wi-Fi"
+        },
+        {
+          "attribute": "storage_gb",
+          "listing_title": "128",
+          "listing_description": "64",
+          "catalogue": "64"
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Space Grey",
+          "listing_description": null,
+          "catalogue": "Space Grey"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Nivora",
+          "listing_description": null,
+          "catalogue": "Nivora"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Canvas T12",
+          "listing_description": null,
+          "catalogue": "Canvas T12"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Tablet",
+          "catalogue": "Tablet"
+        }
+      ],
+      "reason": "The listing gives two answers for storage_gb (128 or 64)",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Ask the seller which detail is correct",
+      "requires_human_review": true,
+      "tool_calls": 2
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "connectivity = Wi-Fi, storage_gb = 128, color = Space Grey, brand = Nivora, model = Canvas T12, storage_gb = 64, category = Tablet",
+        "ms": 1
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Nivora Canvas T12 Space Grey",
+        "why": "Search for similar products to identify which version matches the conflicting storage specifications.",
+        "pickedBy": "llm",
+        "result": "P0063 Nivora Canvas T12 Space Grey 128 GB storage 5G; P0061 Nivora Canvas T12 Space Grey 64 GB storage Wi-Fi; P0062 Nivora Canvas T12 Space Grey 128 GB storage Wi-Fi; P0052 Nivora Canvas T10 Space Grey 128 GB storage 5G; P0057 Nivora Canvas T10 Plus Space Grey 128 GB storage 5G",
+        "ms": 5
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D73964",
+      "title": "Pixora Frame Q5 Plus - Black, 1440p, 144Hz",
+      "description": "Monitor. resolution: FHD."
+    },
+    "result": {
+      "listing_id": "D73964",
+      "decision": "DATA_CONFLICT",
+      "product_id": "",
+      "family_id": "F030",
+      "candidate_products": [
+        "P0147"
+      ],
+      "evidence": [
+        {
+          "attribute": "resolution",
+          "listing_title": "QHD",
+          "listing_description": "FHD",
+          "catalogue": "QHD"
+        },
+        {
+          "attribute": "refresh_hz",
+          "listing_title": "144",
+          "listing_description": null,
+          "catalogue": "144"
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Black",
+          "listing_description": null,
+          "catalogue": "Black"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Pixora",
+          "listing_description": null,
+          "catalogue": "Pixora"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Frame Q5 Plus",
+          "listing_description": null,
+          "catalogue": "Frame Q5 Plus"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Monitor",
+          "catalogue": "Monitor"
+        }
+      ],
+      "reason": "The listing gives two answers for resolution (QHD or FHD)",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Ask the seller which detail is correct",
+      "requires_human_review": true,
+      "tool_calls": 2
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "resolution = QHD, refresh_hz = 144, color = Black, brand = Pixora, model = Frame Q5 Plus, resolution = FHD, category = Monitor",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Pixora Frame Q5 Plus Black",
+        "why": "The listing contains conflicting resolution details, so searching by brand and model will find all potential matches to compare against.",
+        "pickedBy": "llm",
+        "result": "P0146 Pixora Frame Q5 Plus Black FHD 75 Hz refresh; P0147 Pixora Frame Q5 Plus Black QHD 144 Hz refresh; P0142 Pixora Frame Q5 Black QHD 75 Hz refresh; P0141 Pixora Frame Q5 Black FHD 144 Hz refresh; P0148 Pixora Frame Q5 Plus White FHD 75 Hz refresh",
+        "ms": 5
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D98719",
+      "title": "Nivora Pulse X6 - Ocean Blue, 128G storage",
+      "description": "Smartphone with 8 GB RAM. Ocean Blue."
+    },
+    "result": {
+      "listing_id": "D98719",
+      "decision": "VARIANT_MATCH",
+      "product_id": "",
+      "family_id": "F003",
+      "candidate_products": [
+        "P0015",
+        "P0014",
+        "P0004"
+      ],
+      "evidence": [
+        {
+          "attribute": "storage_gb",
+          "listing_title": "128",
+          "listing_description": null,
+          "catalogue": "256"
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Ocean Blue",
+          "listing_description": "Ocean Blue",
+          "catalogue": "Ocean Blue"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Nivora",
+          "listing_description": null,
+          "catalogue": "Nivora"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Pulse X6",
+          "listing_description": null,
+          "catalogue": "Pulse X6"
+        },
+        {
+          "attribute": "ram_gb",
+          "listing_title": null,
+          "listing_description": "8",
+          "catalogue": "8"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Smartphone",
+          "catalogue": "Smartphone"
+        }
+      ],
+      "reason": "We have Pulse X6, but none of its 5 versions match these details",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Add this version to the product family",
+      "requires_human_review": false,
+      "tool_calls": 5
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "storage_gb = 128, color = Ocean Blue, brand = Nivora, model = Pulse X6, ram_gb = 8, category = Smartphone, color = Ocean Blue",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Nivora Pulse X6 Ocean Blue",
+        "why": "This tool will retrieve similar products from the catalogue to check if this specific item already exists.",
+        "pickedBy": "llm",
+        "result": "P0015 Nivora Pulse X6 Ocean Blue 256 GB storage 8 GB RAM; P0014 Nivora Pulse X6 Ocean Blue 128 GB storage 12 GB RAM; P0004 Nivora Pulse X5 Ocean Blue 128 GB storage 8 GB RAM; P0005 Nivora Pulse X5 Ocean Blue 256 GB storage 12 GB RAM; P0010 Nivora Pulse X5 Pro Ocean Blue 256 GB storage 8 GB RAM",
+        "ms": 2
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0015, P0014, P0004, P0005, P0010",
+        "why": "We need to verify if any of the found products match our listing's exact specifications before concluding.",
+        "pickedBy": "llm",
+        "result": "P0015: 1 different, 0 missing; P0014: 1 different, 0 missing; P0004: 1 different, 0 missing; P0005: 3 different, 0 missing; P0010: 2 different, 0 missing",
+        "ms": 0
+      },
+      {
+        "tool": "search_product_family",
+        "input": "Nivora Pulse X6",
+        "why": "The listing specifies model 'Pulse X6', but previous searches only returned mixed results including 'X5' variants, so we need to explicitly search for the entire product family to ensure no relevant versions were missed.",
+        "pickedBy": "llm",
+        "result": "Nivora Pulse X6: P0014, P0011, P0013, P0012, P0015",
+        "ms": 5
+      },
+      {
+        "tool": "compare_products",
+        "input": "the products found so far",
+        "why": "Check the details against Pulse X6",
+        "pickedBy": "code",
+        "result": "P0011: 1 different, 0 missing; P0013: 3 different, 0 missing; P0012: 2 different, 0 missing",
+        "ms": 0
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D30947",
+      "title": "NIVORA CANVAS T12 - Space Grey",
+      "description": "128 GB storage, 5G. Factory sealed."
+    },
+    "result": {
+      "listing_id": "D30947",
+      "decision": "EXACT_MATCH",
+      "product_id": "P0063",
+      "family_id": "F013",
+      "candidate_products": [
+        "P0063"
+      ],
+      "evidence": [
+        {
+          "attribute": "color",
+          "listing_title": "Space Grey",
+          "listing_description": null,
+          "catalogue": "Space Grey"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Nivora",
+          "listing_description": null,
+          "catalogue": "Nivora"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Canvas T12",
+          "listing_description": null,
+          "catalogue": "Canvas T12"
+        },
+        {
+          "attribute": "connectivity",
+          "listing_title": null,
+          "listing_description": "5G",
+          "catalogue": "5G"
+        },
+        {
+          "attribute": "storage_gb",
+          "listing_title": null,
+          "listing_description": "128",
+          "catalogue": "128"
+        }
+      ],
+      "reason": "Every detail matches P0063",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Link this listing to P0063",
+      "requires_human_review": false,
+      "tool_calls": 3
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "color = Space Grey, brand = Nivora, model = Canvas T12, connectivity = 5G, storage_gb = 128",
+        "ms": 1
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Nivora Canvas T12 Space Grey",
+        "why": "This tool will retrieve similar products from our catalogue to check if we already stock this specific item.",
+        "pickedBy": "llm",
+        "result": "P0063 Nivora Canvas T12 Space Grey 128 GB storage 5G; P0061 Nivora Canvas T12 Space Grey 64 GB storage Wi-Fi; P0062 Nivora Canvas T12 Space Grey 128 GB storage Wi-Fi; P0052 Nivora Canvas T10 Space Grey 128 GB storage 5G; P0057 Nivora Canvas T10 Plus Space Grey 128 GB storage 5G",
+        "ms": 3
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0063, P0061, P0062, P0052, P0057",
+        "why": "We need to verify if the listing matches any existing product by comparing its specific attributes against all found candidates.",
+        "pickedBy": "llm",
+        "result": "P0063: 0 different, 0 missing; P0061: 2 different, 0 missing; P0062: 1 different, 0 missing; P0052: 1 different, 0 missing; P0057: 1 different, 0 missing",
+        "ms": 0
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D49608",
+      "title": "Veylan Vortex Y7 | Ocean Blue, 128 GB storage",
+      "description": "Smartphone, model Vortex Y7, 8 GB RAM."
+    },
+    "result": {
+      "listing_id": "D49608",
+      "decision": "NEW_PRODUCT",
+      "product_id": "",
+      "family_id": "",
+      "candidate_products": [],
+      "evidence": [
+        {
+          "attribute": "storage_gb",
+          "listing_title": "128",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Ocean Blue",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Veylan",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Vortex Y7",
+          "listing_description": "Vortex Y7",
+          "catalogue": null
+        },
+        {
+          "attribute": "ram_gb",
+          "listing_title": null,
+          "listing_description": "8",
+          "catalogue": null
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Smartphone",
+          "catalogue": null
+        }
+      ],
+      "reason": "Veylan Vortex Y7 is not in the catalogue",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Create a new product in the catalogue",
+      "requires_human_review": false,
+      "tool_calls": 3
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "storage_gb = 128, color = Ocean Blue, brand = Veylan, model = Vortex Y7, ram_gb = 8, category = Smartphone, model = Vortex Y7",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Veylan Vortex Y7 Ocean Blue",
+        "why": "Search by specific attributes to find if this exact or similar product exists in our catalogue.",
+        "pickedBy": "llm",
+        "result": "P0018 Veylan Orbit S8 Ocean Blue 128 GB storage 8 GB RAM; P0020 Veylan Orbit S8 Ocean Blue 256 GB storage 8 GB RAM; P0019 Veylan Orbit S8 Ocean Blue 128 GB storage 12 GB RAM; P0023 Veylan Orbit S8 Plus Ocean Blue 128 GB storage 8 GB RAM; P0025 Veylan Orbit S8 Plus Ocean Blue 256 GB storage 12 GB RAM",
+        "ms": 4
+      },
+      {
+        "tool": "search_product_family",
+        "input": "Veylan Vortex Y7",
+        "why": "The initial catalogue search only returned Orbit S8 models, so I need to find all versions of the specific Vortex Y7 model to check for an exact match. ",
+        "pickedBy": "llm",
+        "result": "Veylan Orbit S8: P0016, P0020, P0019, P0017, P0018",
+        "ms": 6
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D93970",
+      "title": "Veylan Orbit S8",
+      "description": "Smartphone. 256G storage. Other specifications not supplied."
+    },
+    "result": {
+      "listing_id": "D93970",
+      "decision": "HUMAN_REVIEW",
+      "product_id": "",
+      "family_id": "F004",
+      "candidate_products": [
+        "P0017"
+      ],
+      "evidence": [
+        {
+          "attribute": "brand",
+          "listing_title": "Veylan",
+          "listing_description": null,
+          "catalogue": "Veylan"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Orbit S8",
+          "listing_description": null,
+          "catalogue": "Orbit S8"
+        },
+        {
+          "attribute": "storage_gb",
+          "listing_title": null,
+          "listing_description": "256",
+          "catalogue": "256"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Smartphone",
+          "catalogue": "Smartphone"
+        }
+      ],
+      "reason": "The listing doesn't say: color, ram_gb",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Send to a person. The listing doesn't say: color, ram_gb",
+      "requires_human_review": true,
+      "tool_calls": 2
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "brand = Veylan, model = Orbit S8, storage_gb = 256, category = Smartphone",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Veylan Orbit S8",
+        "why": "This tool will retrieve the closest matching products to our specific listing details.",
+        "pickedBy": "llm",
+        "result": "P0016 Veylan Orbit S8 Midnight Black 128 GB storage 8 GB RAM; P0017 Veylan Orbit S8 Midnight Black 256 GB storage 12 GB RAM; P0022 Veylan Orbit S8 Plus Midnight Black 256 GB storage 8 GB RAM; P0021 Veylan Orbit S8 Plus Midnight Black 128 GB storage 12 GB RAM; P0025 Veylan Orbit S8 Plus Ocean Blue 256 GB storage 12 GB RAM",
+        "ms": 2
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D85432",
+      "title": "Sonvex Echo H40 Ivory wired connection active noise cancelling",
+      "description": "Headphones; retail packaging."
+    },
+    "result": {
+      "listing_id": "D85432",
+      "decision": "EXACT_MATCH",
+      "product_id": "P0080",
+      "family_id": "F016",
+      "candidate_products": [
+        "P0080"
+      ],
+      "evidence": [
+        {
+          "attribute": "noise_cancellation",
+          "listing_title": "ANC",
+          "listing_description": null,
+          "catalogue": "ANC"
+        },
+        {
+          "attribute": "connectivity",
+          "listing_title": "Wired",
+          "listing_description": null,
+          "catalogue": "Wired"
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Ivory",
+          "listing_description": null,
+          "catalogue": "Ivory"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Sonvex",
+          "listing_description": null,
+          "catalogue": "Sonvex"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Echo H40",
+          "listing_description": null,
+          "catalogue": "Echo H40"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Headphones",
+          "catalogue": "Headphones"
+        }
+      ],
+      "reason": "Every detail matches P0080",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Link this listing to P0080",
+      "requires_human_review": false,
+      "tool_calls": 3
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "noise_cancellation = ANC, connectivity = Wired, color = Ivory, brand = Sonvex, model = Echo H40, category = Headphones",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Sonvex Echo H40 Ivory",
+        "why": "This tool will retrieve similar products from our catalogue to check if we already stock this specific model.",
+        "pickedBy": "llm",
+        "result": "P0078 Sonvex Echo H40 Ivory Bluetooth ANC; P0080 Sonvex Echo H40 Ivory Wired ANC; P0079 Sonvex Echo H40 Ivory Wired No ANC; P0085 Sonvex Echo H40 Pro Ivory Wired ANC; P0089 Sonvex Echo H50 Ivory Bluetooth ANC",
+        "ms": 2
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0078, P0080, P0079, P0085, P0089",
+        "why": "We need to verify if the listing matches any of the found products by comparing their specific attributes.",
+        "pickedBy": "llm",
+        "result": "P0078: 1 different, 0 missing; P0080: 0 different, 0 missing; P0079: 1 different, 0 missing; P0085: 1 different, 0 missing; P0089: 2 different, 0 missing",
+        "ms": 0
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D45635",
+      "title": "Frame Q5 Plus by Pixora | 75Hz",
+      "description": "1440p; Black."
+    },
+    "result": {
+      "listing_id": "D45635",
+      "decision": "VARIANT_MATCH",
+      "product_id": "",
+      "family_id": "F030",
+      "candidate_products": [
+        "P0147",
+        "P0146",
+        "P0142"
+      ],
+      "evidence": [
+        {
+          "attribute": "refresh_hz",
+          "listing_title": "75",
+          "listing_description": null,
+          "catalogue": "144"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Pixora",
+          "listing_description": null,
+          "catalogue": "Pixora"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Frame Q5 Plus",
+          "listing_description": null,
+          "catalogue": "Frame Q5 Plus"
+        },
+        {
+          "attribute": "resolution",
+          "listing_title": null,
+          "listing_description": "QHD",
+          "catalogue": "QHD"
+        },
+        {
+          "attribute": "color",
+          "listing_title": null,
+          "listing_description": "Black",
+          "catalogue": "Black"
+        }
+      ],
+      "reason": "We have Frame Q5 Plus, but none of its 5 versions match these details",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Add this version to the product family",
+      "requires_human_review": false,
+      "tool_calls": 5
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "refresh_hz = 75, brand = Pixora, model = Frame Q5 Plus, resolution = QHD, color = Black",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Frame Q5 Plus Pixora Black",
+        "why": "This tool will retrieve similar products from our catalogue to check if we already stock this item.",
+        "pickedBy": "llm",
+        "result": "P0147 Pixora Frame Q5 Plus Black QHD 144 Hz refresh; P0146 Pixora Frame Q5 Plus Black FHD 75 Hz refresh; P0142 Pixora Frame Q5 Black QHD 75 Hz refresh; P0141 Pixora Frame Q5 Black FHD 144 Hz refresh; P0148 Pixora Frame Q5 Plus White FHD 75 Hz refresh",
+        "ms": 2
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0147, P0146, P0142, P0141, P0148",
+        "why": "We need to verify if any of the found products match our listing's exact specifications.",
+        "pickedBy": "llm",
+        "result": "P0147: 1 different, 0 missing; P0146: 1 different, 0 missing; P0142: 1 different, 0 missing; P0141: 3 different, 0 missing; P0148: 2 different, 0 missing",
+        "ms": 0
+      },
+      {
+        "tool": "search_product_family",
+        "input": "Pixora Frame Q5 Plus",
+        "why": "The initial search returned only five results, but we need to ensure we have found every possible version of this product family before comparing them all. Using the product family tool will retrieve the complete set of variants for 'Pixora Frame Q5 Plus', ensuring no potential matches are missed in subsequent comparisons.",
+        "pickedBy": "llm",
+        "result": "Pixora Frame Q5 Plus: P0148, P0147, P0150, P0149, P0146",
+        "ms": 5
+      },
+      {
+        "tool": "compare_products",
+        "input": "the products found so far",
+        "why": "Check the details against Frame Q5 Plus",
+        "pickedBy": "code",
+        "result": "P0150: 1 different, 0 missing; P0149: 3 different, 0 missing",
+        "ms": 0
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D39135",
+      "title": "Kestavo Solstice C3 | Black, 46 mm case",
+      "description": "Smartwatch, model Solstice C3, LTE."
+    },
+    "result": {
+      "listing_id": "D39135",
+      "decision": "NEW_PRODUCT",
+      "product_id": "",
+      "family_id": "",
+      "candidate_products": [],
+      "evidence": [
+        {
+          "attribute": "size_mm",
+          "listing_title": "46",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Black",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Solstice C3",
+          "listing_description": "Solstice C3",
+          "catalogue": null
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Kestavo",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "connectivity",
+          "listing_title": null,
+          "listing_description": "LTE",
+          "catalogue": null
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Smartwatch",
+          "catalogue": null
+        }
+      ],
+      "reason": "Kestavo Solstice C3 is not in the catalogue",
+      "confidence_level": "medium",
+      "confidence_reason": "We have never seen this brand before",
+      "recommended_action": "Create a new product in the catalogue",
+      "requires_human_review": false,
+      "tool_calls": 4
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "size_mm = 46, color = Black, model = Solstice C3, brand = Kestavo, connectivity = LTE, category = Smartwatch, model = Solstice C3",
+        "ms": 1
+      },
+      {
+        "tool": "search_product_family",
+        "input": "Kestavo Solstice C3",
+        "why": "This will retrieve all versions of this specific model to check if any variant exists in our catalogue.",
+        "pickedBy": "llm",
+        "result": "Strideon Tempo W3: P0101, P0102, P0103, P0104, P0105",
+        "ms": 5
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0101, P0102, P0103, P0104, P0105",
+        "why": "We need to verify if any of the found products match the specific listing details before searching elsewhere.",
+        "pickedBy": "llm",
+        "result": "P0101: 4 different, 0 missing; P0102: 2 different, 0 missing; P0103: 5 different, 0 missing; P0104: 4 different, 0 missing; P0105: 4 different, 0 missing",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Kestavo Solstice C3 Black",
+        "why": "The specific product was not found in the family search, so a broader catalogue search is needed to locate it directly. ",
+        "pickedBy": "llm",
+        "result": "P0101 Strideon Tempo W3 Black 42 mm case Bluetooth; P0102 Strideon Tempo W3 Black 46 mm case LTE; P0107 Strideon Tempo W3 Pro Black 42 mm case LTE; P0106 Strideon Tempo W3 Pro Black 42 mm case Bluetooth; P0112 Strideon Tempo W4 Black 42 mm case LTE",
+        "ms": 5
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D70566",
+      "title": "Niovra Canvas T12 | Space Grey",
+      "description": "Tablet. Nivora model Canvas T12; 64 GB storage; Wi-Fi."
+    },
+    "result": {
+      "listing_id": "D70566",
+      "decision": "EXACT_MATCH",
+      "product_id": "P0061",
+      "family_id": "F013",
+      "candidate_products": [
+        "P0061"
+      ],
+      "evidence": [
+        {
+          "attribute": "color",
+          "listing_title": "Space Grey",
+          "listing_description": null,
+          "catalogue": "Space Grey"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Nivora",
+          "listing_description": "Nivora",
+          "catalogue": "Nivora"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Canvas T12",
+          "listing_description": "Canvas T12",
+          "catalogue": "Canvas T12"
+        },
+        {
+          "attribute": "connectivity",
+          "listing_title": null,
+          "listing_description": "Wi-Fi",
+          "catalogue": "Wi-Fi"
+        },
+        {
+          "attribute": "storage_gb",
+          "listing_title": null,
+          "listing_description": "64",
+          "catalogue": "64"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Tablet",
+          "catalogue": "Tablet"
+        }
+      ],
+      "reason": "Every detail matches P0061",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Link this listing to P0061",
+      "requires_human_review": false,
+      "tool_calls": 3
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "color = Space Grey, brand = Nivora, model = Canvas T12, connectivity = Wi-Fi, storage_gb = 64, category = Tablet, brand = Nivora, model = Canvas T12",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Nivora Canvas T12 Space Grey",
+        "why": "This tool will retrieve similar products from our catalogue to check if we already stock this specific tablet.",
+        "pickedBy": "llm",
+        "result": "P0063 Nivora Canvas T12 Space Grey 128 GB storage 5G; P0061 Nivora Canvas T12 Space Grey 64 GB storage Wi-Fi; P0062 Nivora Canvas T12 Space Grey 128 GB storage Wi-Fi; P0052 Nivora Canvas T10 Space Grey 128 GB storage 5G; P0057 Nivora Canvas T10 Plus Space Grey 128 GB storage 5G",
+        "ms": 5
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0063, P0061, P0062, P0052, P0057",
+        "why": "We need to verify if our existing inventory matches the specific listing details before concluding availability.",
+        "pickedBy": "llm",
+        "result": "P0063: 2 different, 0 missing; P0061: 0 different, 0 missing; P0062: 1 different, 0 missing; P0052: 3 different, 0 missing; P0057: 3 different, 0 missing",
+        "ms": 0
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D89653",
+      "title": "Tab Z4 by Veylan | Wi-Fi",
+      "description": "64 GB storage; Mint Green."
+    },
+    "result": {
+      "listing_id": "D89653",
+      "decision": "VARIANT_MATCH",
+      "product_id": "",
+      "family_id": "F014",
+      "candidate_products": [
+        "P0069",
+        "P0070",
+        "P0073"
+      ],
+      "evidence": [
+        {
+          "attribute": "connectivity",
+          "listing_title": "Wi-Fi",
+          "listing_description": null,
+          "catalogue": "5G"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Veylan",
+          "listing_description": null,
+          "catalogue": "Veylan"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Tab Z4",
+          "listing_description": null,
+          "catalogue": "Tab Z4"
+        },
+        {
+          "attribute": "storage_gb",
+          "listing_title": null,
+          "listing_description": "64",
+          "catalogue": "64"
+        },
+        {
+          "attribute": "color",
+          "listing_title": null,
+          "listing_description": "Mint Green",
+          "catalogue": "Mint Green"
+        }
+      ],
+      "reason": "We have Tab Z4, but none of its 5 versions match these details",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Add this version to the product family",
+      "requires_human_review": false,
+      "tool_calls": 5
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "connectivity = Wi-Fi, brand = Veylan, model = Tab Z4, storage_gb = 64, color = Mint Green",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Veylan Tab Z4 Mint Green",
+        "why": "This tool will retrieve similar products from our catalogue to check if we already stock this specific item.",
+        "pickedBy": "llm",
+        "result": "P0069 Veylan Tab Z4 Mint Green 64 GB storage 5G; P0075 Veylan Tab Z4 Pro Mint Green 128 GB storage 5G; P0070 Veylan Tab Z4 Mint Green 128 GB storage Wi-Fi; P0074 Veylan Tab Z4 Pro Mint Green 128 GB storage Wi-Fi; P0073 Veylan Tab Z4 Pro Mint Green 64 GB storage Wi-Fi",
+        "ms": 3
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0069, P0075, P0070, P0074, P0073",
+        "why": "This tool directly compares the listing against all found products to identify exact matches or differences.",
+        "pickedBy": "llm",
+        "result": "P0069: 1 different, 0 missing; P0075: 3 different, 0 missing; P0070: 1 different, 0 missing; P0074: 2 different, 0 missing; P0073: 1 different, 0 missing",
+        "ms": 0
+      },
+      {
+        "tool": "search_product_family",
+        "input": "Veylan Tab Z4",
+        "why": "The listing specifies 'Tab Z4' but the catalogue search returned mixed results including 'Pro' variants, so searching by family ensures we capture all possible versions of this model.",
+        "pickedBy": "llm",
+        "result": "Veylan Tab Z4: P0068, P0066, P0069, P0070, P0067",
+        "ms": 5
+      },
+      {
+        "tool": "compare_products",
+        "input": "the products found so far",
+        "why": "Check the details against Tab Z4",
+        "pickedBy": "code",
+        "result": "P0068: 3 different, 0 missing; P0066: 1 different, 0 missing; P0067: 2 different, 0 missing",
+        "ms": 0
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D10617",
+      "title": "Tenvio Arc A2 Max",
+      "description": "Smartwatch. Bluetooth. Other specifications not supplied."
+    },
+    "result": {
+      "listing_id": "D10617",
+      "decision": "HUMAN_REVIEW",
+      "product_id": "",
+      "family_id": "F025",
+      "candidate_products": [
+        "P0122",
+        "P0124"
+      ],
+      "evidence": [
+        {
+          "attribute": "brand",
+          "listing_title": "Tenvio",
+          "listing_description": null,
+          "catalogue": "Tenvio"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Arc A2 Max",
+          "listing_description": null,
+          "catalogue": "Arc A2 Max"
+        },
+        {
+          "attribute": "connectivity",
+          "listing_title": null,
+          "listing_description": "Bluetooth",
+          "catalogue": "Bluetooth"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Smartwatch",
+          "catalogue": "Smartwatch"
+        }
+      ],
+      "reason": "The listing doesn't say: color, size_mm",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Send to a person. The listing doesn't say: color, size_mm",
+      "requires_human_review": true,
+      "tool_calls": 2
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "brand = Tenvio, model = Arc A2 Max, connectivity = Bluetooth, category = Smartwatch",
+        "ms": 1
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Tenvio Arc A2 Max",
+        "why": "This tool will retrieve similar products from our catalogue to check for an exact match.",
+        "pickedBy": "llm",
+        "result": "P0121 Tenvio Arc A2 Max Black 42 mm case LTE; P0123 Tenvio Arc A2 Max Black 46 mm case LTE; P0125 Tenvio Arc A2 Max Sand 46 mm case LTE; P0122 Tenvio Arc A2 Max Black 46 mm case Bluetooth; P0124 Tenvio Arc A2 Max Sand 42 mm case Bluetooth",
+        "ms": 5
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D70269",
+      "title": "Sonvex Echo H40 - BT wireless",
+      "description": "Headphones. BT wireless. Other specifications not supplied."
+    },
+    "result": {
+      "listing_id": "D70269",
+      "decision": "HUMAN_REVIEW",
+      "product_id": "",
+      "family_id": "F016",
+      "candidate_products": [
+        "P0078",
+        "P0076"
+      ],
+      "evidence": [
+        {
+          "attribute": "connectivity",
+          "listing_title": "Bluetooth",
+          "listing_description": "Bluetooth",
+          "catalogue": "Bluetooth"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Sonvex",
+          "listing_description": null,
+          "catalogue": "Sonvex"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Echo H40",
+          "listing_description": null,
+          "catalogue": "Echo H40"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Headphones",
+          "catalogue": "Headphones"
+        }
+      ],
+      "reason": "The listing doesn't say: color, noise_cancellation",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Send to a person. The listing doesn't say: color, noise_cancellation",
+      "requires_human_review": true,
+      "tool_calls": 2
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "connectivity = Bluetooth, brand = Sonvex, model = Echo H40, connectivity = Bluetooth, category = Headphones",
+        "ms": 1
+      },
+      {
+        "tool": "search_product_family",
+        "input": "Sonvex Echo H40",
+        "why": "This tool will retrieve all known versions of this specific product to check if we already stock it.",
+        "pickedBy": "llm",
+        "result": "Sonvex Echo H40: P0077, P0080, P0078, P0079, P0076",
+        "ms": 5
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D53130",
+      "title": "Veylan Prism E2 | Mint Green, 128 GB storage",
+      "description": "Tablet, model Prism E2, Wi-Fi."
+    },
+    "result": {
+      "listing_id": "D53130",
+      "decision": "NEW_PRODUCT",
+      "product_id": "",
+      "family_id": "",
+      "candidate_products": [],
+      "evidence": [
+        {
+          "attribute": "storage_gb",
+          "listing_title": "128",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Mint Green",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Veylan",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Prism E2",
+          "listing_description": "Prism E2",
+          "catalogue": null
+        },
+        {
+          "attribute": "connectivity",
+          "listing_title": null,
+          "listing_description": "Wi-Fi",
+          "catalogue": null
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Tablet",
+          "catalogue": null
+        }
+      ],
+      "reason": "Veylan Prism E2 is not in the catalogue",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Create a new product in the catalogue",
+      "requires_human_review": false,
+      "tool_calls": 3
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "storage_gb = 128, color = Mint Green, brand = Veylan, model = Prism E2, connectivity = Wi-Fi, category = Tablet, model = Prism E2",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Veylan Prism E2 Mint Green",
+        "why": "Searching by brand, model, and color will find the exact product or closest matches in the catalogue.",
+        "pickedBy": "llm",
+        "result": "P0069 Veylan Tab Z4 Mint Green 64 GB storage 5G; P0075 Veylan Tab Z4 Pro Mint Green 128 GB storage 5G; P0070 Veylan Tab Z4 Mint Green 128 GB storage Wi-Fi; P0074 Veylan Tab Z4 Pro Mint Green 128 GB storage Wi-Fi; P0073 Veylan Tab Z4 Pro Mint Green 64 GB storage Wi-Fi",
+        "ms": 6
+      },
+      {
+        "tool": "search_product_family",
+        "input": "Veylan Prism E2",
+        "why": "The specific model 'Prism E2' was not found in the general search, so searching by brand and model will retrieve all versions of this exact product. ",
+        "pickedBy": "llm",
+        "result": "Veylan Tab Z4: P0068, P0066, P0069, P0070, P0067",
+        "ms": 2
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D64599",
+      "title": "Arvexa Forge L16 - Graphite, 1 TB SSD",
+      "description": "Laptop with 16GB memory. Graphite."
+    },
+    "result": {
+      "listing_id": "D64599",
+      "decision": "VARIANT_MATCH",
+      "product_id": "",
+      "family_id": "F008",
+      "candidate_products": [
+        "P0036",
+        "P0038",
+        "P0040"
+      ],
+      "evidence": [
+        {
+          "attribute": "storage_gb",
+          "listing_title": "1024",
+          "listing_description": null,
+          "catalogue": "512"
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Graphite",
+          "listing_description": "Graphite",
+          "catalogue": "Graphite"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Arvexa",
+          "listing_description": null,
+          "catalogue": "Arvexa"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Forge L16",
+          "listing_description": null,
+          "catalogue": "Forge L16"
+        },
+        {
+          "attribute": "ram_gb",
+          "listing_title": null,
+          "listing_description": "16",
+          "catalogue": "16"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Laptop",
+          "catalogue": "Laptop"
+        }
+      ],
+      "reason": "We have Forge L16, but none of its 5 versions match these details",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Add this version to the product family",
+      "requires_human_review": false,
+      "tool_calls": 5
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "storage_gb = 1024, color = Graphite, brand = Arvexa, model = Forge L16, ram_gb = 16, category = Laptop, color = Graphite",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Arvexa Forge L16 Graphite",
+        "why": "This tool will retrieve similar products from the catalogue to check if an exact match exists.",
+        "pickedBy": "llm",
+        "result": "P0037 Arvexa Forge L16 Graphite 512 GB storage 32 GB RAM; P0036 Arvexa Forge L16 Graphite 512 GB storage 16 GB RAM; P0038 Arvexa Forge L16 Graphite 1024 GB storage 32 GB RAM; P0026 Arvexa Forge L14 Graphite 512 GB storage 16 GB RAM; P0027 Arvexa Forge L14 Graphite 1024 GB storage 32 GB RAM",
+        "ms": 10
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0037, P0036, P0038, P0026, P0027",
+        "why": "We need to verify if any of the found products match our listing's specific 16GB RAM and 1TB storage configuration.}",
+        "pickedBy": "llm",
+        "result": "P0037: 2 different, 0 missing; P0036: 1 different, 0 missing; P0038: 1 different, 0 missing; P0026: 2 different, 0 missing; P0027: 2 different, 0 missing",
+        "ms": 0
+      },
+      {
+        "tool": "search_product_family",
+        "input": "Arvexa Forge L16",
+        "why": "The listing specifies 'Forge L16' but the previous search only returned results for 'L14', so we need to explicitly search for the L16 family to ensure no relevant products are missed.",
+        "pickedBy": "llm",
+        "result": "Arvexa Forge L16: P0038, P0037, P0040, P0039, P0036",
+        "ms": 6
+      },
+      {
+        "tool": "compare_products",
+        "input": "the products found so far",
+        "why": "Check the details against Forge L16",
+        "pickedBy": "code",
+        "result": "P0040: 1 different, 0 missing; P0039: 3 different, 0 missing",
+        "ms": 0
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D49963",
+      "title": "Tevnio Arc A2 Max | Sand",
+      "description": "Smartwatch. Tenvio model Arc A2 Max; 46 mm case; LTE."
+    },
+    "result": {
+      "listing_id": "D49963",
+      "decision": "EXACT_MATCH",
+      "product_id": "P0125",
+      "family_id": "F025",
+      "candidate_products": [
+        "P0125"
+      ],
+      "evidence": [
+        {
+          "attribute": "color",
+          "listing_title": "Sand",
+          "listing_description": null,
+          "catalogue": "Sand"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Tenvio",
+          "listing_description": "Tenvio",
+          "catalogue": "Tenvio"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Arc A2 Max",
+          "listing_description": "Arc A2 Max",
+          "catalogue": "Arc A2 Max"
+        },
+        {
+          "attribute": "connectivity",
+          "listing_title": null,
+          "listing_description": "LTE",
+          "catalogue": "LTE"
+        },
+        {
+          "attribute": "size_mm",
+          "listing_title": null,
+          "listing_description": "46",
+          "catalogue": "46"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Smartwatch",
+          "catalogue": "Smartwatch"
+        }
+      ],
+      "reason": "Every detail matches P0125",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Link this listing to P0125",
+      "requires_human_review": false,
+      "tool_calls": 3
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "color = Sand, brand = Tenvio, model = Arc A2 Max, connectivity = LTE, size_mm = 46, category = Smartwatch, brand = Tenvio, model = Arc A2 Max",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Tenvio Arc A2 Max Sand",
+        "why": "This tool will retrieve similar products from the catalogue to check if this specific smartwatch is already listed.",
+        "pickedBy": "llm",
+        "result": "P0125 Tenvio Arc A2 Max Sand 46 mm case LTE; P0124 Tenvio Arc A2 Max Sand 42 mm case Bluetooth; P0120 Tenvio Arc A2 Sand 46 mm case LTE; P0118 Tenvio Arc A2 Sand 42 mm case LTE; P0119 Tenvio Arc A2 Sand 46 mm case Bluetooth",
+        "ms": 5
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0125, P0124, P0120, P0118, P0119",
+        "why": "This tool directly checks if the current listing matches any of the previously found products to confirm availability. ",
+        "pickedBy": "llm",
+        "result": "P0125: 0 different, 0 missing; P0124: 2 different, 0 missing; P0120: 1 different, 0 missing; P0118: 2 different, 0 missing; P0119: 2 different, 0 missing",
+        "ms": 0
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D19013",
+      "title": "Kestavo Drift D8 | Silver, 1 TB SSD",
+      "description": "Laptop, model Drift D8, 16GB memory."
+    },
+    "result": {
+      "listing_id": "D19013",
+      "decision": "NEW_PRODUCT",
+      "product_id": "",
+      "family_id": "",
+      "candidate_products": [],
+      "evidence": [
+        {
+          "attribute": "storage_gb",
+          "listing_title": "1024",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Silver",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Drift D8",
+          "listing_description": "Drift D8",
+          "catalogue": null
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Kestavo",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "ram_gb",
+          "listing_title": null,
+          "listing_description": "16",
+          "catalogue": null
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Laptop",
+          "catalogue": null
+        }
+      ],
+      "reason": "Kestavo Drift D8 is not in the catalogue",
+      "confidence_level": "medium",
+      "confidence_reason": "We have never seen this brand before",
+      "recommended_action": "Create a new product in the catalogue",
+      "requires_human_review": false,
+      "tool_calls": 4
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "storage_gb = 1024, color = Silver, model = Drift D8, brand = Kestavo, ram_gb = 16, category = Laptop, model = Drift D8",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Kestavo Drift D8 Silver",
+        "why": "Search by brand, model, and color to find similar products in the catalogue.",
+        "pickedBy": "llm",
+        "result": "P0028 Arvexa Forge L14 Silver 512 GB storage 16 GB RAM; P0044 Tenvio Slate N7 Silver 512 GB storage 32 GB RAM; P0039 Arvexa Forge L16 Silver 512 GB storage 32 GB RAM; P0029 Arvexa Forge L14 Silver 512 GB storage 32 GB RAM; P0045 Tenvio Slate N7 Silver 1024 GB storage 16 GB RAM",
+        "ms": 2
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0028, P0044, P0039, P0029, P0045",
+        "why": "We must verify if any of the previously found products match the specific attributes of the listing before searching for the exact model.",
+        "pickedBy": "llm",
+        "result": "P0028: 3 different, 0 missing; P0044: 4 different, 0 missing; P0039: 4 different, 0 missing; P0029: 4 different, 0 missing; P0045: 2 different, 0 missing",
+        "ms": 0
+      },
+      {
+        "tool": "search_product_family",
+        "input": "Kestavo Drift D8",
+        "why": "The initial search returned unrelated products, so I need to find all versions of this specific model to check for an exact match. ",
+        "pickedBy": "llm",
+        "result": "Strideon Tempo W4: P0113, P0115, P0112, P0114, P0111",
+        "ms": 6
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D93977",
+      "title": "Arvexa Vista M24 - White",
+      "description": "Monitor. White. Other specifications not supplied."
+    },
+    "result": {
+      "listing_id": "D93977",
+      "decision": "HUMAN_REVIEW",
+      "product_id": "",
+      "family_id": "F026",
+      "candidate_products": [
+        "P0128",
+        "P0130",
+        "P0129"
+      ],
+      "evidence": [
+        {
+          "attribute": "color",
+          "listing_title": "White",
+          "listing_description": "White",
+          "catalogue": "White"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Arvexa",
+          "listing_description": null,
+          "catalogue": "Arvexa"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Vista M24",
+          "listing_description": null,
+          "catalogue": "Vista M24"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Monitor",
+          "catalogue": "Monitor"
+        }
+      ],
+      "reason": "The listing doesn't say: resolution, refresh_hz",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Send to a person. The listing doesn't say: resolution, refresh_hz",
+      "requires_human_review": true,
+      "tool_calls": 2
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "color = White, brand = Arvexa, model = Vista M24, category = Monitor, color = White",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Arvexa Vista M24 White",
+        "why": "This tool will retrieve similar products from the catalogue to check if this specific monitor is already listed.",
+        "pickedBy": "llm",
+        "result": "P0128 Arvexa Vista M24 White FHD 75 Hz refresh; P0130 Arvexa Vista M24 White QHD 75 Hz refresh; P0129 Arvexa Vista M24 White FHD 144 Hz refresh; P0133 Arvexa Vista M24 Pro White FHD 75 Hz refresh; P0134 Arvexa Vista M24 Pro White FHD 144 Hz refresh",
+        "ms": 5
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D59662",
+      "title": "Veylan Tab Z4",
+      "description": "Tablet. Space Grey. Other specifications not supplied."
+    },
+    "result": {
+      "listing_id": "D59662",
+      "decision": "HUMAN_REVIEW",
+      "product_id": "",
+      "family_id": "F014",
+      "candidate_products": [
+        "P0067",
+        "P0068",
+        "P0066"
+      ],
+      "evidence": [
+        {
+          "attribute": "brand",
+          "listing_title": "Veylan",
+          "listing_description": null,
+          "catalogue": "Veylan"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Tab Z4",
+          "listing_description": null,
+          "catalogue": "Tab Z4"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Tablet",
+          "catalogue": "Tablet"
+        },
+        {
+          "attribute": "color",
+          "listing_title": null,
+          "listing_description": "Space Grey",
+          "catalogue": "Space Grey"
+        }
+      ],
+      "reason": "The listing doesn't say: storage_gb, connectivity",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Send to a person. The listing doesn't say: storage_gb, connectivity",
+      "requires_human_review": true,
+      "tool_calls": 2
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "brand = Veylan, model = Tab Z4, category = Tablet, color = Space Grey",
+        "ms": 1
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Veylan Tab Z4 Space Grey",
+        "why": "This tool will retrieve the closest matching products from our catalogue to check for an existing listing.",
+        "pickedBy": "llm",
+        "result": "P0067 Veylan Tab Z4 Space Grey 64 GB storage 5G; P0068 Veylan Tab Z4 Space Grey 128 GB storage 5G; P0071 Veylan Tab Z4 Pro Space Grey 64 GB storage 5G; P0066 Veylan Tab Z4 Space Grey 64 GB storage Wi-Fi; P0072 Veylan Tab Z4 Pro Space Grey 128 GB storage Wi-Fi",
+        "ms": 3
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D92594",
+      "title": "Nivora Summit U2 | Space Grey, 128 GB storage",
+      "description": "Tablet, model Summit U2, Wi-Fi."
+    },
+    "result": {
+      "listing_id": "D92594",
+      "decision": "NEW_PRODUCT",
+      "product_id": "",
+      "family_id": "",
+      "candidate_products": [],
+      "evidence": [
+        {
+          "attribute": "storage_gb",
+          "listing_title": "128",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Space Grey",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Nivora",
+          "listing_description": null,
+          "catalogue": null
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Summit U2",
+          "listing_description": "Summit U2",
+          "catalogue": null
+        },
+        {
+          "attribute": "connectivity",
+          "listing_title": null,
+          "listing_description": "Wi-Fi",
+          "catalogue": null
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Tablet",
+          "catalogue": null
+        }
+      ],
+      "reason": "Nivora Summit U2 is not in the catalogue",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Create a new product in the catalogue",
+      "requires_human_review": false,
+      "tool_calls": 3
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "storage_gb = 128, color = Space Grey, brand = Nivora, model = Summit U2, connectivity = Wi-Fi, category = Tablet, model = Summit U2",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Nivora Summit U2 Space Grey",
+        "why": "Searching by specific brand, model, and color will find the exact product or closest matches in the catalogue.",
+        "pickedBy": "llm",
+        "result": "P0052 Nivora Canvas T10 Space Grey 128 GB storage 5G; P0063 Nivora Canvas T12 Space Grey 128 GB storage 5G; P0057 Nivora Canvas T10 Plus Space Grey 128 GB storage 5G; P0051 Nivora Canvas T10 Space Grey 64 GB storage Wi-Fi; P0062 Nivora Canvas T12 Space Grey 128 GB storage Wi-Fi",
+        "ms": 3
+      },
+      {
+        "tool": "search_product_family",
+        "input": "Nivora Summit U2",
+        "why": "The specific model 'Summit U2' was not found in the general catalogue search, so searching its product family is the most direct way to find it. ",
+        "pickedBy": "llm",
+        "result": "Nivora Pulse X5: P0004, P0003, P0005, P0002, P0001",
+        "ms": 2
+      }
+    ]
+  },
+  {
+    "listing": {
+      "listing_id": "D56032",
+      "title": "Strideon Tempo W3 - Black, 42 mm case",
+      "description": "Smartwatch with LTE. Black."
+    },
+    "result": {
+      "listing_id": "D56032",
+      "decision": "VARIANT_MATCH",
+      "product_id": "",
+      "family_id": "F021",
+      "candidate_products": [
+        "P0102",
+        "P0101",
+        "P0107"
+      ],
+      "evidence": [
+        {
+          "attribute": "size_mm",
+          "listing_title": "42",
+          "listing_description": null,
+          "catalogue": "46"
+        },
+        {
+          "attribute": "color",
+          "listing_title": "Black",
+          "listing_description": "Black",
+          "catalogue": "Black"
+        },
+        {
+          "attribute": "brand",
+          "listing_title": "Strideon",
+          "listing_description": null,
+          "catalogue": "Strideon"
+        },
+        {
+          "attribute": "model",
+          "listing_title": "Tempo W3",
+          "listing_description": null,
+          "catalogue": "Tempo W3"
+        },
+        {
+          "attribute": "connectivity",
+          "listing_title": null,
+          "listing_description": "LTE",
+          "catalogue": "LTE"
+        },
+        {
+          "attribute": "category",
+          "listing_title": null,
+          "listing_description": "Smartwatch",
+          "catalogue": "Smartwatch"
+        }
+      ],
+      "reason": "We have Tempo W3, but none of its 5 versions match these details",
+      "confidence_level": "high",
+      "confidence_reason": "Every detail was read directly from the listing",
+      "recommended_action": "Add this version to the product family",
+      "requires_human_review": false,
+      "tool_calls": 5
+    },
+    "steps": [
+      {
+        "tool": "extract_attributes",
+        "input": "the listing",
+        "why": "Always read the listing first",
+        "pickedBy": "code",
+        "result": "size_mm = 42, color = Black, brand = Strideon, model = Tempo W3, connectivity = LTE, category = Smartwatch, color = Black",
+        "ms": 0
+      },
+      {
+        "tool": "search_catalogue",
+        "input": "Strideon Tempo W3 Black",
+        "why": "This tool will retrieve similar products from our catalogue to check if we already stock this specific smartwatch.",
+        "pickedBy": "llm",
+        "result": "P0102 Strideon Tempo W3 Black 46 mm case LTE; P0101 Strideon Tempo W3 Black 42 mm case Bluetooth; P0107 Strideon Tempo W3 Pro Black 42 mm case LTE; P0106 Strideon Tempo W3 Pro Black 42 mm case Bluetooth; P0108 Strideon Tempo W3 Pro Black 46 mm case LTE",
+        "ms": 6
+      },
+      {
+        "tool": "compare_products",
+        "input": "P0102, P0101, P0107, P0106, P0108",
+        "why": "We need to verify if any of the found products match our listing's specific attributes like case size and connectivity.",
+        "pickedBy": "llm",
+        "result": "P0102: 1 different, 0 missing; P0101: 1 different, 0 missing; P0107: 1 different, 0 missing; P0106: 2 different, 0 missing; P0108: 2 different, 0 missing",
+        "ms": 0
+      },
+      {
+        "tool": "search_product_family",
+        "input": "Strideon Tempo W3",
+        "why": "To ensure we have every possible version of this model before comparing them all.",
+        "pickedBy": "llm",
+        "result": "Strideon Tempo W3: P0101, P0102, P0103, P0104, P0105",
+        "ms": 2
+      },
+      {
+        "tool": "compare_products",
+        "input": "the products found so far",
+        "why": "Check the details against Tempo W3",
+        "pickedBy": "code",
+        "result": "P0103: 2 different, 0 missing; P0104: 1 different, 0 missing; P0105: 3 different, 0 missing",
+        "ms": 0
+      }
+    ]
+  }
+]

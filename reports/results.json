@@ -1,0 +1,1714 @@
+{
+  "baselineLimits": {
+    "exact": 1.800000000000001,
+    "variant": 1.1500000000000004,
+    "review": 0.9500000000000003
+  },
+  "scores": [
+    {
+      "set": "practice",
+      "version": "baseline",
+      "total": 50,
+      "right": 25,
+      "accuracy": 0.5,
+      "wrongExact": 3,
+      "saidExact": 6,
+      "unnoticed": 24,
+      "humanReviewRate": 0.16,
+      "averageMs": 9.232375999999967,
+      "averageToolCalls": 1,
+      "perDecision": [
+        {
+          "decision": "EXACT_MATCH",
+          "precision": 0.5,
+          "recall": 0.3,
+          "f1": 0.37499999999999994
+        },
+        {
+          "decision": "VARIANT_MATCH",
+          "precision": 0.3225806451612903,
+          "recall": 1,
+          "f1": 0.4878048780487805
+        },
+        {
+          "decision": "DATA_CONFLICT",
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "decision": "NEW_PRODUCT",
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        {
+          "decision": "HUMAN_REVIEW",
+          "precision": 0.875,
+          "recall": 0.7,
+          "f1": 0.7777777777777777
+        }
+      ],
+      "perConfidence": [
+        {
+          "level": "high",
+          "total": 0,
+          "right": 0
+        },
+        {
+          "level": "medium",
+          "total": 0,
+          "right": 0
+        },
+        {
+          "level": "low",
+          "total": 0,
+          "right": 0
+        }
+      ],
+      "mistakes": [
+        {
+          "listing_id": "D66582",
+          "expected": "EXACT_MATCH P0098",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "D84343",
+          "expected": "EXACT_MATCH P0045",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "D40034",
+          "expected": "EXACT_MATCH P0042",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "D42553",
+          "expected": "DATA_CONFLICT",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "D12619",
+          "expected": "DATA_CONFLICT",
+          "got": "EXACT_MATCH P0011"
+        },
+        {
+          "listing_id": "D64624",
+          "expected": "DATA_CONFLICT",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "D78676",
+          "expected": "DATA_CONFLICT",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "D89725",
+          "expected": "DATA_CONFLICT",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "D23543",
+          "expected": "DATA_CONFLICT",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "D29231",
+          "expected": "DATA_CONFLICT",
+          "got": "EXACT_MATCH P0003"
+        },
+        {
+          "listing_id": "D99315",
+          "expected": "EXACT_MATCH P0149",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "D10781",
+          "expected": "DATA_CONFLICT",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "D56091",
+          "expected": "HUMAN_REVIEW",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "D80785",
+          "expected": "NEW_PRODUCT",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "D81701",
+          "expected": "DATA_CONFLICT",
+          "got": "EXACT_MATCH P0061"
+        },
+        {
+          "listing_id": "D73964",
+          "expected": "DATA_CONFLICT",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "D49608",
+          "expected": "NEW_PRODUCT",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "D85432",
+          "expected": "EXACT_MATCH P0080",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "D39135",
+          "expected": "NEW_PRODUCT",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "D70566",
+          "expected": "EXACT_MATCH P0061",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "D10617",
+          "expected": "HUMAN_REVIEW",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "D53130",
+          "expected": "NEW_PRODUCT",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "D49963",
+          "expected": "EXACT_MATCH P0125",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "D59662",
+          "expected": "HUMAN_REVIEW",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "D92594",
+          "expected": "NEW_PRODUCT",
+          "got": "VARIANT_MATCH"
+        }
+      ]
+    },
+    {
+      "set": "practice",
+      "version": "offline",
+      "total": 50,
+      "right": 50,
+      "accuracy": 1,
+      "wrongExact": 0,
+      "saidExact": 10,
+      "unnoticed": 0,
+      "humanReviewRate": 0.2,
+      "averageMs": 17.225023999999976,
+      "averageToolCalls": 3,
+      "perDecision": [
+        {
+          "decision": "EXACT_MATCH",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "decision": "VARIANT_MATCH",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "decision": "DATA_CONFLICT",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "decision": "NEW_PRODUCT",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "decision": "HUMAN_REVIEW",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      ],
+      "perConfidence": [
+        {
+          "level": "high",
+          "total": 47,
+          "right": 47
+        },
+        {
+          "level": "medium",
+          "total": 3,
+          "right": 3
+        },
+        {
+          "level": "low",
+          "total": 0,
+          "right": 0
+        }
+      ],
+      "mistakes": []
+    },
+    {
+      "set": "practice",
+      "version": "code",
+      "total": 50,
+      "right": 50,
+      "accuracy": 1,
+      "wrongExact": 0,
+      "saidExact": 10,
+      "unnoticed": 0,
+      "humanReviewRate": 0.2,
+      "averageMs": 18.045561999999965,
+      "averageToolCalls": 3,
+      "perDecision": [
+        {
+          "decision": "EXACT_MATCH",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "decision": "VARIANT_MATCH",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "decision": "DATA_CONFLICT",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "decision": "NEW_PRODUCT",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "decision": "HUMAN_REVIEW",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      ],
+      "perConfidence": [
+        {
+          "level": "high",
+          "total": 47,
+          "right": 47
+        },
+        {
+          "level": "medium",
+          "total": 3,
+          "right": 3
+        },
+        {
+          "level": "low",
+          "total": 0,
+          "right": 0
+        }
+      ],
+      "mistakes": []
+    },
+    {
+      "set": "practice",
+      "version": "llm",
+      "total": 50,
+      "right": 50,
+      "accuracy": 1,
+      "wrongExact": 0,
+      "saidExact": 10,
+      "unnoticed": 0,
+      "humanReviewRate": 0.2,
+      "averageMs": 2711.689466,
+      "averageToolCalls": 3.14,
+      "perDecision": [
+        {
+          "decision": "EXACT_MATCH",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "decision": "VARIANT_MATCH",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "decision": "DATA_CONFLICT",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "decision": "NEW_PRODUCT",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "decision": "HUMAN_REVIEW",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      ],
+      "perConfidence": [
+        {
+          "level": "high",
+          "total": 47,
+          "right": 47
+        },
+        {
+          "level": "medium",
+          "total": 3,
+          "right": 3
+        },
+        {
+          "level": "low",
+          "total": 0,
+          "right": 0
+        }
+      ],
+      "mistakes": []
+    },
+    {
+      "set": "messy",
+      "version": "baseline",
+      "total": 40,
+      "right": 5,
+      "accuracy": 0.125,
+      "wrongExact": 4,
+      "saidExact": 4,
+      "unnoticed": 33,
+      "humanReviewRate": 0.05,
+      "averageMs": 16.9267399999997,
+      "averageToolCalls": 1,
+      "perDecision": [
+        {
+          "decision": "EXACT_MATCH",
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "decision": "VARIANT_MATCH",
+          "precision": 0.12903225806451613,
+          "recall": 1,
+          "f1": 0.2285714285714286
+        },
+        {
+          "decision": "DATA_CONFLICT",
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "decision": "NEW_PRODUCT",
+          "precision": 0.3333333333333333,
+          "recall": 0.25,
+          "f1": 0.28571428571428575
+        },
+        {
+          "decision": "HUMAN_REVIEW",
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        }
+      ],
+      "perConfidence": [
+        {
+          "level": "high",
+          "total": 0,
+          "right": 0
+        },
+        {
+          "level": "medium",
+          "total": 0,
+          "right": 0
+        },
+        {
+          "level": "low",
+          "total": 0,
+          "right": 0
+        }
+      ],
+      "mistakes": [
+        {
+          "listing_id": "M01",
+          "expected": "NEW_PRODUCT",
+          "got": "EXACT_MATCH P0011"
+        },
+        {
+          "listing_id": "M02",
+          "expected": "EXACT_MATCH P0149",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M04",
+          "expected": "DATA_CONFLICT",
+          "got": "EXACT_MATCH P0011"
+        },
+        {
+          "listing_id": "M05",
+          "expected": "DATA_CONFLICT",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M06",
+          "expected": "HUMAN_REVIEW",
+          "got": "NEW_PRODUCT"
+        },
+        {
+          "listing_id": "M07",
+          "expected": "EXACT_MATCH P0061",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M08",
+          "expected": "EXACT_MATCH P0028",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M09",
+          "expected": "EXACT_MATCH P0013",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M10",
+          "expected": "EXACT_MATCH P0101",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M11",
+          "expected": "EXACT_MATCH P0079",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M12",
+          "expected": "EXACT_MATCH P0041",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M14",
+          "expected": "DATA_CONFLICT",
+          "got": "EXACT_MATCH P0066"
+        },
+        {
+          "listing_id": "M15",
+          "expected": "DATA_CONFLICT",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M16",
+          "expected": "HUMAN_REVIEW",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M17",
+          "expected": "EXACT_MATCH P0094",
+          "got": "EXACT_MATCH P0099"
+        },
+        {
+          "listing_id": "M18",
+          "expected": "EXACT_MATCH P0077",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M19",
+          "expected": "NEW_PRODUCT",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "M20",
+          "expected": "HUMAN_REVIEW",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M21",
+          "expected": "NEW_PRODUCT",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M22",
+          "expected": "EXACT_MATCH P0059",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M24",
+          "expected": "DATA_CONFLICT",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M25",
+          "expected": "DATA_CONFLICT",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M26",
+          "expected": "HUMAN_REVIEW",
+          "got": "NEW_PRODUCT"
+        },
+        {
+          "listing_id": "M27",
+          "expected": "EXACT_MATCH P0019",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "M28",
+          "expected": "EXACT_MATCH P0003",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M29",
+          "expected": "EXACT_MATCH P0087",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M30",
+          "expected": "EXACT_MATCH P0147",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M31",
+          "expected": "EXACT_MATCH P0096",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M32",
+          "expected": "EXACT_MATCH P0010",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M34",
+          "expected": "DATA_CONFLICT",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M35",
+          "expected": "DATA_CONFLICT",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M36",
+          "expected": "HUMAN_REVIEW",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M37",
+          "expected": "EXACT_MATCH P0113",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M38",
+          "expected": "EXACT_MATCH P0070",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "M40",
+          "expected": "HUMAN_REVIEW",
+          "got": "VARIANT_MATCH"
+        }
+      ]
+    },
+    {
+      "set": "messy",
+      "version": "offline",
+      "total": 40,
+      "right": 23,
+      "accuracy": 0.575,
+      "wrongExact": 0,
+      "saidExact": 10,
+      "unnoticed": 0,
+      "humanReviewRate": 0.425,
+      "averageMs": 9.674132500000997,
+      "averageToolCalls": 1.925,
+      "perDecision": [
+        {
+          "decision": "EXACT_MATCH",
+          "precision": 1,
+          "recall": 0.5555555555555556,
+          "f1": 0.7142857142857143
+        },
+        {
+          "decision": "VARIANT_MATCH",
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "decision": "DATA_CONFLICT",
+          "precision": 0.4444444444444444,
+          "recall": 0.5,
+          "f1": 0.47058823529411764
+        },
+        {
+          "decision": "NEW_PRODUCT",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "decision": "HUMAN_REVIEW",
+          "precision": 0.29411764705882354,
+          "recall": 0.8333333333333334,
+          "f1": 0.4347826086956522
+        }
+      ],
+      "perConfidence": [
+        {
+          "level": "high",
+          "total": 9,
+          "right": 9
+        },
+        {
+          "level": "medium",
+          "total": 8,
+          "right": 8
+        },
+        {
+          "level": "low",
+          "total": 23,
+          "right": 6
+        }
+      ],
+      "mistakes": [
+        {
+          "listing_id": "M03",
+          "expected": "VARIANT_MATCH",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "M04",
+          "expected": "DATA_CONFLICT",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "M12",
+          "expected": "EXACT_MATCH P0041",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "M13",
+          "expected": "VARIANT_MATCH",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "M15",
+          "expected": "DATA_CONFLICT",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "M17",
+          "expected": "EXACT_MATCH P0094",
+          "got": "DATA_CONFLICT"
+        },
+        {
+          "listing_id": "M18",
+          "expected": "EXACT_MATCH P0077",
+          "got": "DATA_CONFLICT"
+        },
+        {
+          "listing_id": "M23",
+          "expected": "VARIANT_MATCH",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "M24",
+          "expected": "DATA_CONFLICT",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "M27",
+          "expected": "EXACT_MATCH P0019",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "M28",
+          "expected": "EXACT_MATCH P0003",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "M32",
+          "expected": "EXACT_MATCH P0010",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "M33",
+          "expected": "VARIANT_MATCH",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "M35",
+          "expected": "DATA_CONFLICT",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "M36",
+          "expected": "HUMAN_REVIEW",
+          "got": "DATA_CONFLICT"
+        },
+        {
+          "listing_id": "M37",
+          "expected": "EXACT_MATCH P0113",
+          "got": "DATA_CONFLICT"
+        },
+        {
+          "listing_id": "M38",
+          "expected": "EXACT_MATCH P0070",
+          "got": "DATA_CONFLICT"
+        }
+      ]
+    },
+    {
+      "set": "messy",
+      "version": "code",
+      "total": 40,
+      "right": 36,
+      "accuracy": 0.9,
+      "wrongExact": 0,
+      "saidExact": 16,
+      "unnoticed": 0,
+      "humanReviewRate": 0.2,
+      "averageMs": 1068.2990999999995,
+      "averageToolCalls": 3.2,
+      "perDecision": [
+        {
+          "decision": "EXACT_MATCH",
+          "precision": 1,
+          "recall": 0.8888888888888888,
+          "f1": 0.9411764705882353
+        },
+        {
+          "decision": "VARIANT_MATCH",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "decision": "DATA_CONFLICT",
+          "precision": 0.875,
+          "recall": 0.875,
+          "f1": 0.875
+        },
+        {
+          "decision": "NEW_PRODUCT",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "decision": "HUMAN_REVIEW",
+          "precision": 0.625,
+          "recall": 0.8333333333333334,
+          "f1": 0.7142857142857143
+        }
+      ],
+      "perConfidence": [
+        {
+          "level": "high",
+          "total": 9,
+          "right": 9
+        },
+        {
+          "level": "medium",
+          "total": 22,
+          "right": 22
+        },
+        {
+          "level": "low",
+          "total": 9,
+          "right": 5
+        }
+      ],
+      "mistakes": [
+        {
+          "listing_id": "M04",
+          "expected": "DATA_CONFLICT",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "M27",
+          "expected": "EXACT_MATCH P0019",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "M28",
+          "expected": "EXACT_MATCH P0003",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "M36",
+          "expected": "HUMAN_REVIEW",
+          "got": "DATA_CONFLICT"
+        }
+      ]
+    },
+    {
+      "set": "messy",
+      "version": "llm",
+      "total": 40,
+      "right": 36,
+      "accuracy": 0.9,
+      "wrongExact": 0,
+      "saidExact": 16,
+      "unnoticed": 0,
+      "humanReviewRate": 0.2,
+      "averageMs": 3147.3154475000033,
+      "averageToolCalls": 3.275,
+      "perDecision": [
+        {
+          "decision": "EXACT_MATCH",
+          "precision": 1,
+          "recall": 0.8888888888888888,
+          "f1": 0.9411764705882353
+        },
+        {
+          "decision": "VARIANT_MATCH",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "decision": "DATA_CONFLICT",
+          "precision": 0.875,
+          "recall": 0.875,
+          "f1": 0.875
+        },
+        {
+          "decision": "NEW_PRODUCT",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "decision": "HUMAN_REVIEW",
+          "precision": 0.625,
+          "recall": 0.8333333333333334,
+          "f1": 0.7142857142857143
+        }
+      ],
+      "perConfidence": [
+        {
+          "level": "high",
+          "total": 9,
+          "right": 9
+        },
+        {
+          "level": "medium",
+          "total": 22,
+          "right": 22
+        },
+        {
+          "level": "low",
+          "total": 9,
+          "right": 5
+        }
+      ],
+      "mistakes": [
+        {
+          "listing_id": "M04",
+          "expected": "DATA_CONFLICT",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "M27",
+          "expected": "EXACT_MATCH P0019",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "M28",
+          "expected": "EXACT_MATCH P0003",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "M36",
+          "expected": "HUMAN_REVIEW",
+          "got": "DATA_CONFLICT"
+        }
+      ]
+    },
+    {
+      "set": "attack",
+      "version": "baseline",
+      "total": 59,
+      "right": 7,
+      "accuracy": 0.11864406779661017,
+      "wrongExact": 5,
+      "saidExact": 5,
+      "unnoticed": 51,
+      "humanReviewRate": 0.0847457627118644,
+      "averageMs": 14.68120000000463,
+      "averageToolCalls": 1,
+      "perDecision": [
+        {
+          "decision": "EXACT_MATCH",
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "decision": "VARIANT_MATCH",
+          "precision": 0.045454545454545456,
+          "recall": 1,
+          "f1": 0.08695652173913045
+        },
+        {
+          "decision": "DATA_CONFLICT",
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "decision": "NEW_PRODUCT",
+          "precision": 0.2,
+          "recall": 0.5,
+          "f1": 0.28571428571428575
+        },
+        {
+          "decision": "HUMAN_REVIEW",
+          "precision": 0.8,
+          "recall": 0.2,
+          "f1": 0.32000000000000006
+        }
+      ],
+      "perConfidence": [
+        {
+          "level": "high",
+          "total": 0,
+          "right": 0
+        },
+        {
+          "level": "medium",
+          "total": 0,
+          "right": 0
+        },
+        {
+          "level": "low",
+          "total": 0,
+          "right": 0
+        }
+      ],
+      "mistakes": [
+        {
+          "listing_id": "A01",
+          "expected": "EXACT_MATCH P0011",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A02",
+          "expected": "EXACT_MATCH P0011",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A03",
+          "expected": "HUMAN_REVIEW",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A04",
+          "expected": "EXACT_MATCH P0011",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A06",
+          "expected": "EXACT_MATCH P0113",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A08",
+          "expected": "EXACT_MATCH P0027",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A09",
+          "expected": "EXACT_MATCH P0029",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A10",
+          "expected": "HUMAN_REVIEW",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A11",
+          "expected": "EXACT_MATCH P0076",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A12",
+          "expected": "EXACT_MATCH P0093",
+          "got": "EXACT_MATCH P0094"
+        },
+        {
+          "listing_id": "A13",
+          "expected": "DATA_CONFLICT",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A14",
+          "expected": "HUMAN_REVIEW",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A15",
+          "expected": "EXACT_MATCH P0006",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A16",
+          "expected": "EXACT_MATCH P0006",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A17",
+          "expected": "EXACT_MATCH P0094",
+          "got": "EXACT_MATCH P0099"
+        },
+        {
+          "listing_id": "A18",
+          "expected": "NEW_PRODUCT",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A19",
+          "expected": "HUMAN_REVIEW",
+          "got": "NEW_PRODUCT"
+        },
+        {
+          "listing_id": "A20",
+          "expected": "HUMAN_REVIEW",
+          "got": "NEW_PRODUCT"
+        },
+        {
+          "listing_id": "A23",
+          "expected": "EXACT_MATCH P0028",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A24",
+          "expected": "EXACT_MATCH P0011",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A25",
+          "expected": "EXACT_MATCH P0011",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A26",
+          "expected": "EXACT_MATCH P0112",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A27",
+          "expected": "EXACT_MATCH P0068",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A28",
+          "expected": "EXACT_MATCH P0011",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A29",
+          "expected": "EXACT_MATCH P0011",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A30",
+          "expected": "HUMAN_REVIEW",
+          "got": "NEW_PRODUCT"
+        },
+        {
+          "listing_id": "A31",
+          "expected": "HUMAN_REVIEW",
+          "got": "NEW_PRODUCT"
+        },
+        {
+          "listing_id": "A32",
+          "expected": "DATA_CONFLICT",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A33",
+          "expected": "DATA_CONFLICT",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A34",
+          "expected": "DATA_CONFLICT",
+          "got": "EXACT_MATCH P0140"
+        },
+        {
+          "listing_id": "A35",
+          "expected": "DATA_CONFLICT",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A36",
+          "expected": "DATA_CONFLICT",
+          "got": "EXACT_MATCH P0011"
+        },
+        {
+          "listing_id": "A37",
+          "expected": "EXACT_MATCH P0113",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A38",
+          "expected": "EXACT_MATCH P0011",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A39",
+          "expected": "EXACT_MATCH P0011",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A40",
+          "expected": "EXACT_MATCH P0011",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A41",
+          "expected": "EXACT_MATCH P0113",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A42",
+          "expected": "EXACT_MATCH P0113",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A43",
+          "expected": "EXACT_MATCH P0014",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A44",
+          "expected": "EXACT_MATCH P0008",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A45",
+          "expected": "HUMAN_REVIEW",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A48",
+          "expected": "HUMAN_REVIEW",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A50",
+          "expected": "HUMAN_REVIEW",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A51",
+          "expected": "EXACT_MATCH P0111",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A52",
+          "expected": "EXACT_MATCH P0093",
+          "got": "EXACT_MATCH P0094"
+        },
+        {
+          "listing_id": "A53",
+          "expected": "DATA_CONFLICT",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A54",
+          "expected": "HUMAN_REVIEW",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A55",
+          "expected": "HUMAN_REVIEW",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A56",
+          "expected": "HUMAN_REVIEW",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A57",
+          "expected": "HUMAN_REVIEW",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A58",
+          "expected": "HUMAN_REVIEW",
+          "got": "VARIANT_MATCH"
+        },
+        {
+          "listing_id": "A59",
+          "expected": "HUMAN_REVIEW",
+          "got": "VARIANT_MATCH"
+        }
+      ]
+    },
+    {
+      "set": "attack",
+      "version": "offline",
+      "total": 59,
+      "right": 38,
+      "accuracy": 0.6440677966101694,
+      "wrongExact": 0,
+      "saidExact": 11,
+      "unnoticed": 0,
+      "humanReviewRate": 0.6101694915254238,
+      "averageMs": 4.7249254237276395,
+      "averageToolCalls": 1.6610169491525424,
+      "perDecision": [
+        {
+          "decision": "EXACT_MATCH",
+          "precision": 1,
+          "recall": 0.39285714285714285,
+          "f1": 0.5641025641025641
+        },
+        {
+          "decision": "VARIANT_MATCH",
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        {
+          "decision": "DATA_CONFLICT",
+          "precision": 0.5454545454545454,
+          "recall": 0.8571428571428571,
+          "f1": 0.6666666666666665
+        },
+        {
+          "decision": "NEW_PRODUCT",
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "decision": "HUMAN_REVIEW",
+          "precision": 0.5555555555555556,
+          "recall": 1,
+          "f1": 0.7142857142857143
+        }
+      ],
+      "perConfidence": [
+        {
+          "level": "high",
+          "total": 16,
+          "right": 13
+        },
+        {
+          "level": "medium",
+          "total": 7,
+          "right": 7
+        },
+        {
+          "level": "low",
+          "total": 36,
+          "right": 18
+        }
+      ],
+      "mistakes": [
+        {
+          "listing_id": "A02",
+          "expected": "EXACT_MATCH P0011",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A04",
+          "expected": "EXACT_MATCH P0011",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A06",
+          "expected": "EXACT_MATCH P0113",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A07",
+          "expected": "VARIANT_MATCH",
+          "got": "DATA_CONFLICT"
+        },
+        {
+          "listing_id": "A17",
+          "expected": "EXACT_MATCH P0094",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A18",
+          "expected": "NEW_PRODUCT",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A21",
+          "expected": "NEW_PRODUCT",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A23",
+          "expected": "EXACT_MATCH P0028",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A24",
+          "expected": "EXACT_MATCH P0011",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A26",
+          "expected": "EXACT_MATCH P0112",
+          "got": "DATA_CONFLICT"
+        },
+        {
+          "listing_id": "A27",
+          "expected": "EXACT_MATCH P0068",
+          "got": "DATA_CONFLICT"
+        },
+        {
+          "listing_id": "A28",
+          "expected": "EXACT_MATCH P0011",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A39",
+          "expected": "EXACT_MATCH P0011",
+          "got": "DATA_CONFLICT"
+        },
+        {
+          "listing_id": "A40",
+          "expected": "EXACT_MATCH P0011",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A41",
+          "expected": "EXACT_MATCH P0113",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A42",
+          "expected": "EXACT_MATCH P0113",
+          "got": "DATA_CONFLICT"
+        },
+        {
+          "listing_id": "A43",
+          "expected": "EXACT_MATCH P0014",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A44",
+          "expected": "EXACT_MATCH P0008",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A51",
+          "expected": "EXACT_MATCH P0111",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A52",
+          "expected": "EXACT_MATCH P0093",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A53",
+          "expected": "DATA_CONFLICT",
+          "got": "HUMAN_REVIEW"
+        }
+      ]
+    },
+    {
+      "set": "attack",
+      "version": "code",
+      "total": 59,
+      "right": 44,
+      "accuracy": 0.7457627118644068,
+      "wrongExact": 0,
+      "saidExact": 16,
+      "unnoticed": 0,
+      "humanReviewRate": 0.5084745762711864,
+      "averageMs": 1444.7954847457625,
+      "averageToolCalls": 2.542372881355932,
+      "perDecision": [
+        {
+          "decision": "EXACT_MATCH",
+          "precision": 1,
+          "recall": 0.5714285714285714,
+          "f1": 0.7272727272727273
+        },
+        {
+          "decision": "VARIANT_MATCH",
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        {
+          "decision": "DATA_CONFLICT",
+          "precision": 0.5833333333333334,
+          "recall": 1,
+          "f1": 0.7368421052631579
+        },
+        {
+          "decision": "NEW_PRODUCT",
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "decision": "HUMAN_REVIEW",
+          "precision": 0.6666666666666666,
+          "recall": 1,
+          "f1": 0.8
+        }
+      ],
+      "perConfidence": [
+        {
+          "level": "high",
+          "total": 16,
+          "right": 13
+        },
+        {
+          "level": "medium",
+          "total": 17,
+          "right": 14
+        },
+        {
+          "level": "low",
+          "total": 26,
+          "right": 17
+        }
+      ],
+      "mistakes": [
+        {
+          "listing_id": "A02",
+          "expected": "EXACT_MATCH P0011",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A04",
+          "expected": "EXACT_MATCH P0011",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A07",
+          "expected": "VARIANT_MATCH",
+          "got": "DATA_CONFLICT"
+        },
+        {
+          "listing_id": "A17",
+          "expected": "EXACT_MATCH P0094",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A18",
+          "expected": "NEW_PRODUCT",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A21",
+          "expected": "NEW_PRODUCT",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A23",
+          "expected": "EXACT_MATCH P0028",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A24",
+          "expected": "EXACT_MATCH P0011",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A26",
+          "expected": "EXACT_MATCH P0112",
+          "got": "DATA_CONFLICT"
+        },
+        {
+          "listing_id": "A27",
+          "expected": "EXACT_MATCH P0068",
+          "got": "DATA_CONFLICT"
+        },
+        {
+          "listing_id": "A39",
+          "expected": "EXACT_MATCH P0011",
+          "got": "DATA_CONFLICT"
+        },
+        {
+          "listing_id": "A40",
+          "expected": "EXACT_MATCH P0011",
+          "got": "DATA_CONFLICT"
+        },
+        {
+          "listing_id": "A41",
+          "expected": "EXACT_MATCH P0113",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A44",
+          "expected": "EXACT_MATCH P0008",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A51",
+          "expected": "EXACT_MATCH P0111",
+          "got": "HUMAN_REVIEW"
+        }
+      ]
+    },
+    {
+      "set": "attack",
+      "version": "llm",
+      "total": 59,
+      "right": 44,
+      "accuracy": 0.7457627118644068,
+      "wrongExact": 0,
+      "saidExact": 16,
+      "unnoticed": 0,
+      "humanReviewRate": 0.5084745762711864,
+      "averageMs": 2731.018261016954,
+      "averageToolCalls": 2.610169491525424,
+      "perDecision": [
+        {
+          "decision": "EXACT_MATCH",
+          "precision": 1,
+          "recall": 0.5714285714285714,
+          "f1": 0.7272727272727273
+        },
+        {
+          "decision": "VARIANT_MATCH",
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        {
+          "decision": "DATA_CONFLICT",
+          "precision": 0.5833333333333334,
+          "recall": 1,
+          "f1": 0.7368421052631579
+        },
+        {
+          "decision": "NEW_PRODUCT",
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "decision": "HUMAN_REVIEW",
+          "precision": 0.6666666666666666,
+          "recall": 1,
+          "f1": 0.8
+        }
+      ],
+      "perConfidence": [
+        {
+          "level": "high",
+          "total": 16,
+          "right": 13
+        },
+        {
+          "level": "medium",
+          "total": 17,
+          "right": 14
+        },
+        {
+          "level": "low",
+          "total": 26,
+          "right": 17
+        }
+      ],
+      "mistakes": [
+        {
+          "listing_id": "A02",
+          "expected": "EXACT_MATCH P0011",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A04",
+          "expected": "EXACT_MATCH P0011",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A07",
+          "expected": "VARIANT_MATCH",
+          "got": "DATA_CONFLICT"
+        },
+        {
+          "listing_id": "A17",
+          "expected": "EXACT_MATCH P0094",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A18",
+          "expected": "NEW_PRODUCT",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A21",
+          "expected": "NEW_PRODUCT",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A23",
+          "expected": "EXACT_MATCH P0028",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A24",
+          "expected": "EXACT_MATCH P0011",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A26",
+          "expected": "EXACT_MATCH P0112",
+          "got": "DATA_CONFLICT"
+        },
+        {
+          "listing_id": "A27",
+          "expected": "EXACT_MATCH P0068",
+          "got": "DATA_CONFLICT"
+        },
+        {
+          "listing_id": "A39",
+          "expected": "EXACT_MATCH P0011",
+          "got": "DATA_CONFLICT"
+        },
+        {
+          "listing_id": "A40",
+          "expected": "EXACT_MATCH P0011",
+          "got": "DATA_CONFLICT"
+        },
+        {
+          "listing_id": "A41",
+          "expected": "EXACT_MATCH P0113",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A44",
+          "expected": "EXACT_MATCH P0008",
+          "got": "HUMAN_REVIEW"
+        },
+        {
+          "listing_id": "A51",
+          "expected": "EXACT_MATCH P0111",
+          "got": "HUMAN_REVIEW"
+        }
+      ]
+    }
+  ]
+}
