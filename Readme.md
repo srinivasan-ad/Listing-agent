@@ -335,7 +335,7 @@ Code reads the other 40 listings by itself, so they never need an LLM.
 - **Labels before the number.** "RAM 64GB storage 512GB" is read wrongly, and ends as a contradiction.
 - **The small LLM gives up on some wording**, like "sealed" or "8/256". Those listings go to a person. (The 9B could explain both.)
 - **The LLM can change its answer between runs**, even at temperature 0. Two of the harder listings did, so the scores on those sets can move by one or two.
-- **The harder listings were made up for this project**, and I fixed problems after seeing the results. So those scores are a bit generous.
+- **The harder listings were made up for this project.** I fixed problems after seeing the results, and five examples in the LLM prompt are phrases from these listings. So those scores are a bit generous.
 
 ## What I would improve next
 
@@ -357,7 +357,7 @@ src/
   eval/      the scoring
   cli.ts     where the program starts
 tests/       automatic tests
-docs/        the diagram, and six example traces
+docs/        the diagram, six example traces, and the prompts
 reports/     the full scores: the last run (results.md), and the two tests with the 9B
 traces/      every step of every listing, for the same three runs
 ```
@@ -366,7 +366,7 @@ My assumptions are in [Assumptions.md](Assumptions.md).
 
 ## How I used AI
 
-I used an AI assistant, Claude, while building this, as the assignment allows.
+I used an AI assistant, Claude, while building this, as the assignment allows. The main prompts I gave it, and the two prompts my agent uses, are in [docs/prompts.md](docs/prompts.md).
 
 - **Design:** I worked out the design with it, and used it to look for flaws. After a few iterations I settled on one design, started building from it, and kept improving it as the project progressed.
 - **Development:** because the workflow was clear from the start, it helped me write the code faster and with more clarity.
